@@ -37,7 +37,7 @@ const T=[{"tag": 5, "satz": "Der Schritt darf klein sein. Entscheidend ist nur, 
 const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Berlin'}));
 const heute=(now.getFullYear()>2026||(now.getFullYear()===2026&&now.getMonth()===11))?(now.getFullYear()>2026?99:now.getDate()):0;
 const g=document.getElementById('g'),p=n=>String(n).padStart(2,'0');
-for(let n=1;n<=24;n++){const b=document.createElement('button');b.className='d';
+for(let n=5;n<=24;n++){const b=document.createElement('button');b.className='d';
  if(n<5){b.classList.add('vor');b.innerHTML=`<span>${p(n)}</span><small>Der Kalender startet am 5. Dezember</small>`;b.disabled=true}
  else if(n>heute){b.classList.add('zu');b.innerHTML=`<span>${p(n)}</span><small>öffnet am ${n}.12.</small>`;b.disabled=true}
  else{const t=T.find(x=>x.tag===n);b.innerHTML=`<img loading="lazy" src="img/klein_${p(n)}.jpg" alt="Türchen ${n}: ${t.satz.replace(/"/g,'')}"><span></span>`;b.onclick=()=>open_(t)}
