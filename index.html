@@ -191,7 +191,9 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
 
 <script>
 {
-const DS = id => "https://www.checkout-ds24.com/product/" + id;
+const BERLIN = new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Berlin"}));
+const ADVENT = BERLIN.getFullYear()===2026 && BERLIN.getMonth()===11 && (BERLIN.getDate()===21 || BERLIN.getDate()===22);
+const DS = id => "https://www.checkout-ds24.com/product/" + id + (ADVENT && +id===782953 ? "?voucher=ADVENT15" : "");
 const DR = id => "https://drive.google.com/file/d/" + id + "/view";
 const ICON = {
  dl:'<svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="16" fill="#A0674B"/><path d="M17 9v11m-5-5l5 5 5-5M10 24h14" fill="none" stroke="#18181A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -241,6 +243,7 @@ const P = [
   caps:["Cover","Der „Ich bleibe bis …“-Planer","15 Sätze für den Esstisch","Notfallkarte fürs Handy"],
   files:[["Feiertags-Survival-Kit (PDF)","1TMYu3j5SlBUTanAlVPqcCgVBMkgxbnVZ"]], pair:"grenzen"}
 ];
+if (ADVENT) { const pk = P.find(p => p.key === "paket"); pk.price = "15 €"; pk.badge = "Adventspreis bis 22.12."; }
 const byKey = k => P.find(p => p.key === k);
 const priceHtml = p => `<div class="price">${p.price}${p.was ? `<s>${p.was}</s>` : ""}</div>`;
 document.getElementById("grid").innerHTML = P.map(p => `
