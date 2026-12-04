@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><meta property="og:image" content="https://aminbenj21-cell.github.io/aufwaertsblick/img/paket-1.jpg">
-<title>AufwaertsBlick Workbooks</title>
+<title>AufwärtsBlick – Selbstcoaching-Workbooks für mehr Selbstwert</title>
+<meta name="description" content="Workbooks zum Ausdrucken oder Ausfüllen am Tablet: freundlicher mit dir sprechen, klarer Nein sagen, gut durch die Feiertage. Psychologie mit Quellen, 10–15 Minuten am Tag.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -94,12 +95,38 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
 .hgrid,.steps,.fgrid2,.two,.fcols{grid-template-columns:1fr}.fan{height:300px}.card{grid-template-columns:96px minmax(0,1fr);padding:16px}.free img{margin:0 auto}}
 @media(max-width:600px){.tgrid,.pains{grid-template-columns:1fr}table{font-size:13px}th,td{padding:9px 8px}}
 .mbar{display:none}@media(max-width:760px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;justify-content:space-between;align-items:center;gap:12px;padding:10px max(5vw,16px);background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 20px -14px #000}.mbar .price{font-size:26px}#v-produkt{padding-bottom:100px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* v4: Effekte */
+header.top{background:color-mix(in srgb,var(--g) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);transition:box-shadow .3s}
+header.top .hbar{transition:padding .3s}header.top.mini .hbar{padding-block:6px}header.top.mini .mono{width:40px}
+.logo{font-size:24px;letter-spacing:-.01em}.logo .mono{width:50px;height:auto;transition:transform .5s cubic-bezier(.2,.8,.2,1),width .3s;filter:drop-shadow(0 2px 6px rgba(160,103,75,.35))}
+.logo:hover .mono{transform:rotate(-6deg) scale(1.06)}
+.hero{position:relative;background:radial-gradient(900px 480px at 88% 18%,rgba(160,103,75,.38),transparent 62%),radial-gradient(700px 420px at 4% 105%,rgba(91,110,82,.42),transparent 60%),var(--g)}
+.hero:before{content:"";position:absolute;left:-90px;bottom:-110px;width:420px;height:433px;background:url(img/logo-520.png) center/contain no-repeat;opacity:.05;pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{background:linear-gradient(100deg,#FAF9F7 30%,#F2C9A0 70%,#FAF9F7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{position:relative;overflow:hidden;transition:transform .2s,box-shadow .25s,filter .2s;box-shadow:0 8px 18px -10px rgba(160,103,75,.8)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 14px 26px -12px rgba(160,103,75,.9)}
+.btn.alt{box-shadow:none}.btn.alt:hover{box-shadow:0 10px 22px -14px currentColor}
+.btn:not(.alt):after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:not(.alt):hover:after{transform:translateX(120%)}
+.card,.pain,.step,.val,details,.box{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-5px);box-shadow:0 22px 40px -26px rgba(0,0,0,.45);border-color:color-mix(in srgb,var(--gold) 40%,var(--line))}
+.card img{transition:transform .5s cubic-bezier(.2,.8,.2,1)}.card:hover img{transform:rotate(-2deg) scale(1.04)}
+.pain{position:relative;overflow:hidden}.pain:before{content:"\201E";position:absolute;right:12px;top:-18px;font:700 90px/1 "Inter Tight",serif;color:var(--gold);opacity:.13}
+.pain:hover,.step:hover{transform:translateY(-3px);box-shadow:0 16px 30px -22px rgba(0,0,0,.4)}
+.band>.wrap>h2:after,.about h2:after{content:"";display:block;width:46px;height:3px;border-radius:3px;background:var(--gold);margin-top:14px}
+.free h2:after{background:#fff!important}
+.gal img{transition:transform .4s}.gal figure:hover img{transform:scale(1.02)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:no-preference){.fan img{animation:flt 7s ease-in-out infinite}.fan img:nth-child(2){animation-delay:-2.3s}.fan img:nth-child(3){animation-delay:-4.6s}
+@keyframes flt{0%,100%{translate:0 0}50%{translate:0 -9px}}}
+@media(max-width:760px){.logo{font-size:21px}.logo .mono{width:42px}.hero:before{width:260px;height:268px;left:auto;right:-70px;bottom:-60px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="hbar">
- <a class="logo" href="#start"><img class="mono" src="img/logo-64.png" width="34" height="35" alt="AufwaertsBlick Logo"><span>Aufwaerts<b>Blick</b></span></a>
+ <a class="logo" href="#start"><img class="mono" src="img/logo-160.png" width="50" height="52" alt="AufwärtsBlick Logo"><span>Aufwärts<b>Blick</b></span></a>
  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menü</button>
  <nav class="main" id="nav"><a href="kalender/" style="color:#A0674B;font-weight:700">Adventskalender</a><a href="#workbooks">Workbooks</a><a href="#ablauf">So funktioniert's</a><a href="#ueber">Über uns</a><a href="#fragen">Fragen</a><a href="#gratis">Gratis</a></nav>
 </div></header>
@@ -135,8 +162,8 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
   <div style="overflow-x:auto;margin-top:22px"><table id="cmp"></table></div></div></div>
 
  <div class="band" id="ueber"><div class="wrap about">
-  <div><h2>Über AufwaertsBlick</h2>
-   <p>AufwaertsBlick ist aus dem Selbstcoaching-Buch „Trotz allem – aufwärts“ entstanden. Auf Instagram erklären wir jeden Tag um 18:30 ein Stück Alltagspsychologie: warum der innere Kritiker so laut ist, warum Nein sagen so schwerfällt und was ein kleiner nächster Schritt sein kann.</p>
+  <div><h2>Über AufwärtsBlick</h2>
+   <p>AufwärtsBlick ist aus dem Selbstcoaching-Buch „Trotz allem – aufwärts“ entstanden. Auf Instagram erklären wir jeden Tag um 18:30 ein Stück Alltagspsychologie: warum der innere Kritiker so laut ist, warum Nein sagen so schwerfällt und was ein kleiner nächster Schritt sein kann.</p>
    <p>Die Workbooks sind die ruhige Fortsetzung davon. Keine großen Versprechen, sondern Übungen, die man an einem gewöhnlichen Dienstagabend wirklich machen kann.</p>
    <a class="btn alt" href="https://www.instagram.com/aufwaertsblick/">@aufwaertsblick auf Instagram</a></div>
   <div class="vals"><div class="val"><b>Ehrlich statt Hochglanz.</b> Wir versprechen keine Heilung und keine Wunder. Wir geben dir Werkzeuge für die Selbstreflexion.</div>
@@ -147,8 +174,8 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
 
  <div class="band free" id="gratis"><div class="wrap fgrid2">
   <div><h2>Noch unsicher? Starte gratis.</h2>
-   <p style="max-width:38em">Das Starter-Set: 7 Tage, 7 kleine Impulse für einen freundlicheren Blick auf dich selbst – mit 4 Übungen gegen den inneren Kritiker und 21 Sätzen für schwere Tage. PDF, 11 Seiten, ohne Anmeldung.</p>
-   <a class="btn" href="https://drive.google.com/file/d/1EdnNGQ9bP4P73zBu2OCzuIuIF5P_DJXJ/view">Starter-Set kostenlos öffnen</a></div>
+   <p style="max-width:38em">Das Starter-Set: 7 Tage, 7 kleine Impulse für einen freundlicheren Blick auf dich selbst – mit 4 Übungen gegen den inneren Kritiker und 21 Sätzen für schwere Tage. Mit Mini-Check zum Vergleichen. PDF, 12 Seiten, ohne Anmeldung.</p>
+   <a class="btn" href="https://drive.google.com/file/d/1f7dMvFywvlHdF_bROuMJz_DEpDM7k7uR/view">Starter-Set kostenlos öffnen</a></div>
   <img src="img/starter-1.jpg" alt="Cover Starter-Set 7 Tage Selbstwert-Impulse"></div></div>
 
  <div class="band crisis" style="padding-block:28px"><div class="wrap"><b>Wenn es dir gerade sehr schlecht geht:</b> Bitte hol dir sofort Hilfe. TelefonSeelsorge 0800 111 0 111 oder 0800 111 0 222 (DE, kostenlos, rund um die Uhr), 142 (AT), 143 (CH), Notruf 112. Unsere Workbooks sind Selbstcoaching-Material zur Selbstreflexion und ersetzen keine ärztliche oder psychotherapeutische Behandlung.</div></div>
@@ -162,18 +189,18 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
 <!-- ============ RECHT ============ -->
 <section class="view band" id="v-impressum"><div class="doc">
  <h2>Impressum</h2>
- <p><b>Angaben gemäß § 5 DDG</b><br>Benjamin Arndt<br>AufwaertsBlick<br>Klosterstraße 12<br>33034 Brakel<br>Deutschland</p>
+ <p><b>Angaben gemäß § 5 DDG</b><br>Benjamin Arndt<br>AufwärtsBlick<br>Klosterstraße 12<br>33034 Brakel<br>Deutschland</p>
  <p><b>Kontakt</b><br>E-Mail: aufwaertsblick@gmail.com</p>
  <p><b>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV:</b> Benjamin Arndt, Anschrift wie oben</p>
  <p><b>Verkauf:</b> Die Produkte werden über die Digistore24 GmbH, St.-Godehard-Straße 32, 31139 Hildesheim, als Wiederverkäufer angeboten. Vertragspartner beim Kauf ist Digistore24.</p>
  <p><b>Verbraucherstreitbeilegung:</b> Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
- <p><b>Hinweis zu den Inhalten:</b> Die Inhalte von AufwaertsBlick dienen der Selbstreflexion und Inspiration. Sie ersetzen keine ärztliche, psychotherapeutische oder sonstige fachliche Beratung oder Behandlung.</p>
- <p><b>Bildnachweis:</b> Abbildungen zeigen Seiten und Cover unserer eigenen Workbooks. Coverfotos: Pexels (pexels.com, Pexels-Lizenz, kommerziell frei nutzbar) – Fotos Nr. 5253698, 29158931, 14829122, 3278757, 5441432. Gestaltung: AufwaertsBlick.</p>
+ <p><b>Hinweis zu den Inhalten:</b> Die Inhalte von AufwärtsBlick dienen der Selbstreflexion und Inspiration. Sie ersetzen keine ärztliche, psychotherapeutische oder sonstige fachliche Beratung oder Behandlung.</p>
+ <p><b>Bildnachweis:</b> Abbildungen zeigen Seiten und Cover unserer eigenen Workbooks. Coverfotos: Pexels (pexels.com, Pexels-Lizenz, kommerziell frei nutzbar) – Fotos Nr. 5253698, 29158931, 14829122, 3278757, 5441432. Gestaltung: AufwärtsBlick.</p>
  <p><a class="btn alt" href="#start">Zurück zum Shop</a></p></div></section>
 
 <section class="view band" id="v-datenschutz"><div class="doc">
  <h2>Datenschutzerklärung</h2>
- <h3>1. Verantwortlicher</h3><p>Benjamin Arndt, AufwaertsBlick, Klosterstraße 12, 33034 Brakel, aufwaertsblick@gmail.com</p>
+ <h3>1. Verantwortlicher</h3><p>Benjamin Arndt, AufwärtsBlick, Klosterstraße 12, 33034 Brakel, aufwaertsblick@gmail.com</p>
  <h3>2. Aufruf dieser Seite</h3><p>Diese Seite setzt selbst keine Cookies, enthält kein Tracking und kein Kontaktformular. Beim Aufruf verarbeitet der technische Anbieter, über den die Seite bereitgestellt wird, technisch notwendige Verbindungsdaten (z. B. IP-Adresse, Zeitpunkt, Browser) zur Auslieferung und Sicherheit der Seite (Art. 6 Abs. 1 lit. f DSGVO). Schriftarten werden von Google Fonts (Google Ireland Ltd.) geladen; dabei wird deine IP-Adresse an Google übermittelt.</p>
  <h3>3. Kauf über Digistore24</h3><p>Der Verkauf läuft über die Digistore24 GmbH (Hildesheim) als Wiederverkäufer. Digistore24 ist für die Zahlungsabwicklung eigenständig verantwortlich. Wir erhalten Name, E-Mail-Adresse und Bestelldaten zur Vertragsabwicklung und Kundenbetreuung (Art. 6 Abs. 1 lit. b DSGVO) und bewahren sie nach den handels- und steuerrechtlichen Fristen auf.</p>
  <h3>4. Downloads über Google Drive</h3><p>Die PDF-Dateien werden über Google Drive (Google Ireland Ltd.) bereitgestellt. Beim Öffnen eines Download-Links gelten die Datenschutzbestimmungen von Google.</p>
@@ -184,10 +211,10 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
 </main>
 
 <footer class="band" style="padding-block:40px"><div class="wrap">
- <div class="fcols"><div><div class="logo" style="color:#FAF9F7;margin-bottom:10px"><img class="mono" src="img/logo-64.png" width="40" height="41" alt=""><span>Aufwaerts<b>Blick</b></span></div><p>Selbstcoaching-Workbooks für mehr Selbstwert im Alltag. Jeden Tag um 18:30 ein Impuls auf Instagram.</p></div>
+ <div class="fcols"><div><div class="logo" style="color:#FAF9F7;margin-bottom:10px"><img class="mono" src="img/logo-160.png" width="60" height="62" alt=""><span>Aufwärts<b>Blick</b></span></div><p>Selbstcoaching-Workbooks für mehr Selbstwert im Alltag. Jeden Tag um 18:30 ein Impuls auf Instagram.</p></div>
  <div><h4>Shop</h4><ul><li><a href="#produkt-leiser-kritiker">Leiser Kritiker</a></li><li><a href="#produkt-grenzen">Grenzen ohne Schuld</a></li><li><a href="#produkt-paket">Selbstwert-Paket</a></li><li><a href="#produkt-feiertage">Feiertags-Survival-Kit</a></li></ul></div>
  <div><h4>Service</h4><ul><li><a href="#fragen">Häufige Fragen</a></li><li><a href="#impressum">Impressum</a></li><li><a href="#datenschutz">Datenschutz</a></li><li>Kontakt: aufwaertsblick@gmail.com</li></ul></div></div>
- <div class="copy">© 2026 AufwaertsBlick · Benjamin Arndt · Klosterstraße 12 · 33034 Brakel</div></div></footer>
+ <div class="copy">© 2026 AufwärtsBlick · Benjamin Arndt · Klosterstraße 12 · 33034 Brakel</div></div></footer>
 
 <script>
 {
@@ -206,42 +233,42 @@ document.getElementById("pains").innerHTML = [["Das war wieder peinlich.","Nach 
  .map(([q,t]) => `<div class="pain"><q>${q}</q><span class="meta">${t}</span></div>`).join("");
 
 const P = [
- {key:"leiser-kritiker", id:782951, img:"kritiker", name:"Leiser Kritiker", sub:"14 Tage für einen freundlicheren inneren Dialog", price:"12 €", pages:20, days:"14 Tage",
-  short:["14 Tagesübungen in 4 Etappen","Kritiker-Tagebuch für 2 Wochen","Notfallkarte für laute Tage"],
+ {key:"leiser-kritiker", id:782951, img:"kritiker", name:"Leiser Kritiker", sub:"14 Tage für einen freundlicheren inneren Dialog", price:"12 €", pages:26, days:"14 Tage",
+  short:["14 Tagesübungen in 4 Etappen","Übersetzungshilfe: 12 Kritiker-Sätze mit Antworten","Vorher-nachher-Check, Notfallkarte, 4-Wochen-Plan"],
   text:"Kennst du Sätze wie „Das war wieder peinlich“ oder „Du bist nicht gut genug“? Fast jeder Mensch hat so eine Stimme. Sie ist irgendwann entstanden, um dich zu schützen – nur ihr Ton ist hart geblieben. Dieses Workbook will sie nicht zum Schweigen bringen. Es hilft dir, sie leiser zu drehen und ihr eine zweite Stimme gegenüberzustellen: deine innere Fürsorge.",
-  toc:["Erkennen (Tag 1–4): Was sagt er, wann, und wessen Stimme ist das?","Verstehen (Tag 5–7): Was will er schützen? Wo entscheidet er noch mit?","Antworten (Tag 8–11): Dialog, Freundinnen-Frage, Fakten-Check, Mitgefühls-Brief","Neu sprechen (Tag 12–14): Sätze, die du dir wirklich glaubst","Notfallkarte zum Ausschneiden","Kritiker-Tagebuch für 2 Wochen"],
+  toc:["Erkennen (Tag 1–4): Was sagt er, wann, und wessen Stimme ist das?","Verstehen (Tag 5–7): Was will er schützen? Wo entscheidet er noch mit?","Antworten (Tag 8–11): Dialog, Freundinnen-Frage, Fakten-Check, Mitgefühls-Brief","Neu sprechen (Tag 12–14): Sätze, die du dir wirklich glaubst","Dein Startpunkt und dein Ergebnis: Vorher-nachher-Check","Übersetzungshilfe: 12 Kritiker-Sätze und freundliche Antworten","Selbstmitgefühls-Pause für laute Momente (1 Minute)","Notfallkarte zum Ausschneiden und Kritiker-Tagebuch für 2 Wochen","4-Wochen-Plan zum Dranbleiben, Quellen und Hilfsangebote"],
   forYes:["du mit anderen geduldig bist, mit dir selbst aber streng","du dich nach Gesprächen oft klein redest","du freundlicher mit dir sprechen willst – ohne aufgesetztes Positiv-Denken"],
   forNo:["du gerade in einer akuten Krise steckst – dann ist ein Workbook nicht das Richtige, bitte hol dir Hilfe (TelefonSeelsorge 0800 111 0 111)","du eine Therapie ersetzen möchtest"],
-  method:"Kritiker-Dialog, Freundinnen-Frage, Gedanken-Check nach den Grundideen der kognitiven Verhaltenstherapie (Beck) und Selbstmitgefühl nach Kristin Neff (2003).",
-  caps:["Cover","Tag 1: Wer spricht da eigentlich?","Tag 8: Der Dialog","Notfallkarte für laute Tage"],
-  files:[["Workbook „Leiser Kritiker“ (PDF)","1s3fjH30MreDKHXxfmrg2N3vAVZ1OFfRj"]], pair:"paket"},
- {key:"grenzen", id:782952, img:"grenzen", name:"Grenzen ohne Schuld", sub:"10 Tage Nein sagen lernen – freundlich, klar, ohne schlechtes Gewissen", price:"12 €", pages:15, days:"10 Tage",
-  short:["10 Tagesübungen in 4 Etappen","Satzbank: 20 Sätze für ein freundliches Nein","Grenz-Protokoll für 7 Tage"],
+  method:"Kritiker-Dialog, Freundinnen-Frage, Gedanken-Check nach den Grundideen der kognitiven Verhaltenstherapie (Beck) und Selbstmitgefühl nach Kristin Neff (2003), Abstand durch Selbstgespräche in der dritten Person (Kross u. a., 2014). Alle Quellen stehen im Heft.",
+  caps:["Cover","Tag 1: Wer spricht da eigentlich?","Tag 8: Der Dialog","Übersetzungshilfe: 12 Kritiker-Sätze"],
+  files:[["Workbook „Leiser Kritiker“ (PDF)","1S-1_Ys_wJLcF9kQRxK9R4fvt_9pg5DGo"]], pair:"paket"},
+ {key:"grenzen", id:782952, img:"grenzen", name:"Grenzen ohne Schuld", sub:"10 Tage Nein sagen lernen – freundlich, klar, ohne schlechtes Gewissen", price:"12 €", pages:21, days:"10 Tage",
+  short:["10 Tagesübungen in 4 Etappen","Satzbank mit 20 Sätzen + Antworten auf Gegenwind","Gesprächsplan, Grenzen-Landkarte, Vorher-nachher-Check"],
   text:"Wenn du immer Ja sagst, sagst du irgendwann Nein zu dir selbst – zu Ruhe, Gesundheit und Zeit für das, was dir wichtig ist. Grenzen sind kein Egoismus. Sie sorgen dafür, dass du da sein kannst, ohne dich zu verlieren. Dieses Workbook führt dich von „Mir ist alles zu viel“ zu freundlichen, klaren Grenzen.",
-  toc:["Wahrnehmen (Tag 1–2): Grenz-Inventur und warum Nein so schwerfällt","Klären (Tag 3–4): deine Grenzlinie und deine Werte","Sagen (Tag 5–7): das kleine Nein, Ich-Botschaften, Grenzen im Job","Halten (Tag 8–10): Familie und Feiertage, schlechtes Gewissen, dein Plan","Satzbank mit 20 Sätzen","Grenz-Protokoll für 7 Tage"],
+  toc:["Wahrnehmen (Tag 1–2): Grenz-Inventur und warum Nein so schwerfällt","Klären (Tag 3–4): deine Grenzlinie und deine Werte","Sagen (Tag 5–7): das kleine Nein, Ich-Botschaften, Grenzen im Job","Halten (Tag 8–10): Familie und Feiertage, schlechtes Gewissen, dein Plan","Startpunkt und Grenzen-Landkarte: Wo brauchst du am meisten Schutz?","Satzbank mit 20 Sätzen für ein freundliches Nein","Wenn andere auf dein Nein reagieren: 6 typische Reaktionen und ruhige Antworten","Gesprächsplan für ein großes Grenzgespräch (DESC-Modell)","Grenz-Protokoll für 7 Tage, Ergebnis-Check, Quellen und Hilfsangebote"],
   forYes:["du oft Ja sagst und Nein meinst","dich nach einem Nein tagelang das schlechte Gewissen plagt","du im Job oder in der Familie mehr Klarheit willst"],
   forNo:["du in einer Beziehung Gewalt erlebst – bitte wende dich an das Hilfetelefon 116 016","du eine Beratung oder Therapie ersetzen möchtest"],
-  method:"Grenz-Inventur, Werte-Kompass, Ich-Botschaften und konkrete Wenn-dann-Pläne, mit denen Vorsätze im Alltag besser gelingen (Gollwitzer, 1999).",
-  caps:["Cover","Tag 5: Das kleine Nein","Satzbank: 20 Sätze","Grenz-Protokoll"],
-  files:[["Workbook „Grenzen ohne Schuld“ (PDF)","1JJzr3LeeLW3AeDLhzQ3thA6xJxOagx6F"]], pair:"paket"},
- {key:"paket", id:782953, img:"paket", badge:"Spare 5 €", name:"Selbstwert-Paket", sub:"Leiser Kritiker + Grenzen ohne Schuld + Bonus: Gewohnheits-Tracker 2027", price:"19 €", was:"24 €", pages:50, days:"24 Tage",
-  short:["Beide Workbooks (35 Seiten, 24 Tagesübungen)","Bonus: Gewohnheits-Tracker 2027 (15 Seiten)","Notfallkarte, Satzbank, Tagebuch, Protokoll"],
+  method:"Grenz-Inventur, Werte-Kompass, Ich-Botschaften und konkrete Wenn-dann-Pläne, mit denen Vorsätze im Alltag besser gelingen (Gollwitzer, 1999), dazu der DESC-Gesprächsplan aus dem Selbstbehauptungstraining (Bower &amp; Bower, 1976). Alle Quellen stehen im Heft.",
+  caps:["Cover","Tag 5: Das kleine Nein","Satzbank: 20 Sätze","Gesprächsplan für große Grenzgespräche"],
+  files:[["Workbook „Grenzen ohne Schuld“ (PDF)","14wEtq51vBYKbD7psNAavqce3W1S9KlHj"]], pair:"paket"},
+ {key:"paket", id:782953, img:"paket", badge:"Spare 5 €", name:"Selbstwert-Paket", sub:"Leiser Kritiker + Grenzen ohne Schuld + Bonus: Gewohnheits-Tracker 2027", price:"19 €", was:"24 €", pages:66, days:"24 Tage",
+  short:["Beide Workbooks (47 Seiten, 24 Tagesübungen)","Bonus: Gewohnheits-Tracker 2027 (19 Seiten)","Alle Werkzeuge: Übersetzungshilfe, Satzbank, Gesprächsplan"],
   text:"Freundlicher mit dir sprechen und klarer Nein sagen: Die beiden Themen hängen eng zusammen. Wer seinen inneren Kritiker leiser dreht, traut sich eher, Grenzen zu setzen – und umgekehrt. Im Paket bekommst du beide Workbooks und als Bonus den Gewohnheits-Tracker für 2027, mit dem du kleine Schritte sichtbar machst.",
-  toc:["Workbook „Leiser Kritiker“ – 14 Tage (20 Seiten)","Workbook „Grenzen ohne Schuld“ – 10 Tage (15 Seiten)","Bonus: Gewohnheits-Tracker 2027 – 12 Monatsseiten und Jahresrückblick (15 Seiten)"],
+  toc:["Workbook „Leiser Kritiker“ – 14 Tage (26 Seiten)","Workbook „Grenzen ohne Schuld“ – 10 Tage (21 Seiten)","Bonus: Gewohnheits-Tracker 2027 – Gewohnheits-Baukasten, 12 Monatsseiten, 3 Quartals-Checks und Jahresrückblick (19 Seiten)"],
   forYes:["dich beide Themen ansprechen","du dir für den Jahresanfang etwas Gutes vornehmen willst","du kleine Gewohnheiten sichtbar machen möchtest"],
   forNo:["du gerade nur Zeit für ein Thema hast – dann starte mit einem einzelnen Heft"],
-  method:"Alle Methoden aus beiden Workbooks, dazu die Tracker-Regel „nie zweimal aussetzen“ für neue Gewohnheiten.",
+  method:"Alle Methoden aus beiden Workbooks, dazu ein Gewohnheits-Baukasten nach der Forschung zur Gewohnheitsbildung (Lally u. a., 2010) und die Regel „nie zweimal aussetzen“.",
   caps:["Alle drei Hefte im Paket","Monatsseite im Gewohnheits-Tracker","Leiser Kritiker: Tag 8","Grenzen ohne Schuld: Satzbank"], gal:["paket-1","tracker-2","kritiker-3","grenzen-3"],
-  files:[["Workbook „Leiser Kritiker“ (PDF)","1s3fjH30MreDKHXxfmrg2N3vAVZ1OFfRj"],["Workbook „Grenzen ohne Schuld“ (PDF)","1JJzr3LeeLW3AeDLhzQ3thA6xJxOagx6F"],["Bonus: Gewohnheits-Tracker 2027 (PDF)","1okbI3Ze9sC9wU056uu7xxPXnqJt5_Uh3"]], pair:"feiertage"},
- {key:"feiertage", id:783074, img:"feiertage", badge:"Nur bis 31.12.", name:"Feiertags-Survival-Kit", sub:"Gut durch Weihnachten und Silvester – mit Familie, Erwartungen und dir selbst", price:"9 €", pages:12, days:"vorher · währenddessen · danach",
-  short:["„Ich bleibe bis …“-Planer und Energie-Budget","15 Sätze für schwierige Gespräche am Esstisch","Notfallkarte fürs Handy"],
+  files:[["Workbook „Leiser Kritiker“ (PDF)","1S-1_Ys_wJLcF9kQRxK9R4fvt_9pg5DGo"],["Workbook „Grenzen ohne Schuld“ (PDF)","14wEtq51vBYKbD7psNAavqce3W1S9KlHj"],["Bonus: Gewohnheits-Tracker 2027 (PDF)","191LvnQYR5O5t607c1XEKa-fArthGdxzs"]], pair:"feiertage"},
+ {key:"feiertage", id:783074, img:"feiertage", badge:"Nur bis 31.12.", name:"Feiertags-Survival-Kit", sub:"Gut durch Weihnachten und Silvester – mit Familie, Erwartungen und dir selbst", price:"9 €", pages:15, days:"vorher · währenddessen · danach",
+  short:["„Ich bleibe bis …“-Planer und Energie-Budget","15 Sätze für schwierige Gespräche am Esstisch","Neu: Gastgeber-Entlastung, Absprache-Plan, Trauer an Festtagen"],
   text:"Volle Kalender, hohe Erwartungen, alte Familienrollen, Fragen am Esstisch, die wehtun – oder eine Stille, die lauter ist als jedes Fest. Dieses Kit hilft dir, die Tage vorher zu planen, währenddessen bei dir zu bleiben und danach freundlich zurückzuschauen.",
-  toc:["Erwartungs-Check","„Ich bleibe bis …“-Planer mit Wenn-dann-Plan","Energie-Budget für die Feiertage","15 Sätze für schwierige Gespräche am Esstisch","Ausstieg in 4 Schritten, wenn es kracht","Wenn dein innerer Kritiker mitfeiert","Allein an den Feiertagen – mit Hilfsangeboten","Notfallkarte fürs Handy","Rückblick statt Vorsätze"],
+  toc:["Erwartungs-Check","„Ich bleibe bis …“-Planer mit Wenn-dann-Plan","Energie-Budget für die Feiertage","Gastgeberin oder Gastgeber? Weniger ist genug","Die Absprache mit deiner Begleitung (Codewort, Abfahrt, Rollen)","15 Sätze für schwierige Gespräche am Esstisch","Ausstieg in 4 Schritten, wenn es kracht","Wenn dein innerer Kritiker mitfeiert","Allein an den Feiertagen – mit Hilfsangeboten","Wenn Trauer mitfeiert: der leere Stuhl am Tisch","Notfallkarte fürs Handy","Rückblick statt Vorsätze"],
   forYes:["dich die Feiertage jedes Jahr Kraft kosten","du dich vor bestimmten Fragen oder Gesprächen fürchtest","du die Tage allein verbringst und sie bewusst gestalten willst"],
   forNo:["du Gewalt oder Bedrohung erlebst – bitte wende dich an das Hilfetelefon 116 016 oder den Notruf 112"],
   method:"Wenn-dann-Pläne (Gollwitzer, 1999), Erdungsübung 5-4-3-2-1, Selbstmitgefühl und ein Dankbarkeits-Rückblick (Emmons & McCullough, 2003).",
   caps:["Cover","Der „Ich bleibe bis …“-Planer","15 Sätze für den Esstisch","Notfallkarte fürs Handy"],
-  files:[["Feiertags-Survival-Kit (PDF)","1TMYu3j5SlBUTanAlVPqcCgVBMkgxbnVZ"]], pair:"grenzen"}
+  files:[["Feiertags-Survival-Kit (PDF)","1NiHWawa0aprCZstGUWzjP1km27yPdGl-"]], pair:"grenzen"}
 ];
 if (ADVENT) { const pk = P.find(p => p.key === "paket"); pk.price = "15 €"; pk.badge = "Adventspreis bis 22.12."; }
 const byKey = k => P.find(p => p.key === k);
@@ -252,7 +279,7 @@ document.getElementById("grid").innerHTML = P.map(p => `
  <ul>${p.short.map(s => `<li>${s}</li>`).join("")}</ul>
  <div class="row" style="justify-content:space-between">${priceHtml(p)}<div class="row"><a class="btn alt sm" href="#produkt-${p.key}">Ansehen</a><a class="btn sm" href="${DS(p.id)}">Kaufen</a></div></div></div></article>`).join("");
 
-const rows = [["Thema","Innerer Kritiker","Grenzen setzen","Beide + Tracker","Feiertage"],["Umfang","14 Tage · 20 S.","10 Tage · 15 S.","24 Tage · 50 S.","12 Seiten"],["Zeit pro Tag","10–15 Min.","10–15 Min.","10–15 Min.","ca. 30 Min. vorab"],["Extras","Notfallkarte, Tagebuch","Satzbank, Protokoll","alle + Tracker 2027","Notfallkarte, Hilfsangebote"],["Preis","12 €","12 €","19 €","9 €"]];
+const rows = [["Thema","Innerer Kritiker","Grenzen setzen","Beide + Tracker","Feiertage"],["Umfang","14 Tage · 26 S.","10 Tage · 21 S.","24 Tage · 66 S.","15 Seiten"],["Zeit pro Tag","10–15 Min.","10–15 Min.","10–15 Min.","ca. 30 Min. vorab"],["Extras","Übersetzungshilfe, Notfallkarte, Tagebuch","Satzbank, Gesprächsplan, Protokoll","alle + Tracker 2027","Notfallkarte, Absprache-Plan, Hilfsangebote"],["Preis","12 €","12 €","19 €","9 €"]];
 document.getElementById("cmp").innerHTML = `<thead><tr><th></th>${["Leiser Kritiker","Grenzen ohne Schuld","Selbstwert-Paket","Feiertags-Kit"].map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>` +
  rows.map(r => `<tr><td><b>${r[0]}</b></td>${r.slice(1).map(c => `<td>${c}</td>`).join("")}</tr>`).join("") +
  `<tr><td></td>${P.map(p => `<td><a class="btn sm" href="#produkt-${p.key}">Ansehen</a></td>`).join("")}</tr></tbody>`;
@@ -295,6 +322,18 @@ function danke(p) {
  <p class="meta">Selbstcoaching-Material, kein Ersatz für ärztliche oder psychotherapeutische Behandlung. In Krisen: TelefonSeelsorge 0800 111 0 111.</p>
  <p><a class="btn alt" href="#start">Zum Shop</a></p>`;
 }
+
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const IO = "IntersectionObserver" in window && !RM ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); IO.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" }) : null;
+function reveal() {
+ if (!IO) return;
+ document.querySelectorAll(".view.on :is(.card,.pain,.step,.t,.val,details,.box,.toc li,.band>.wrap>h2,.about>div,.fgrid2>*)").forEach((el, i) => {
+  if (el.classList.contains("in")) return;
+  el.classList.add("rv"); el.style.transitionDelay = (i % 4) * 70 + "ms"; IO.observe(el);
+ });
+}
+const topBar = document.querySelector("header.top");
+addEventListener("scroll", () => topBar.classList.toggle("mini", scrollY > 40), { passive: true });
 const SECTIONS = ["workbooks","ablauf","ueber","fragen","gratis"];
 function route() {
  const h = location.hash.slice(1);
@@ -306,6 +345,7 @@ function route() {
  if (v === "start" && SECTIONS.includes(h) && (el = document.getElementById(h))) el.scrollIntoView();
  else window.scrollTo(0, 0);
  nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false");
+ reveal();
 }
 const nav = document.getElementById("nav"), menuBtn = document.getElementById("menuBtn");
 menuBtn.addEventListener("click", () => { const o = nav.classList.toggle("open"); menuBtn.setAttribute("aria-expanded", String(o)); });
