@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><meta property="og:image" content="https://aminbenj21-cell.github.io/aufwaertsblick/img/paket-1.jpg">
 <title>AufwaertsBlick Workbooks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
@@ -28,7 +29,7 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 /* Kopf */
 header.top{position:sticky;top:0;z-index:20;background:var(--g);color:#FAF9F7;box-shadow:0 6px 20px -14px #000}
 .hbar{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:0 auto;padding:12px max(5vw,16px)}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight",Inter,sans-serif;font-size:22px;text-decoration:none}.logo b{color:var(--gold)}
+.logo .mono{display:block;filter:drop-shadow(0 1px 1px rgba(0,0,0,.12))}.logo{display:flex;align-items:center;gap:10px;font-family:"Inter Tight",Inter,sans-serif;font-size:22px;text-decoration:none}.logo b{color:var(--gold)}
 nav.main{display:flex;gap:22px;font-size:15px}nav.main a{text-decoration:none;opacity:.88}nav.main a:hover{opacity:1;text-decoration:underline}
 .menu{display:none;background:none;border:1.5px solid #FAF9F7;color:#FAF9F7;border-radius:10px;min-height:44px;padding:0 14px;font:600 15px Inter,sans-serif}
 /* Hero */
@@ -98,7 +99,7 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
 </head>
 <body>
 <header class="top"><div class="hbar">
- <a class="logo" href="#start"><svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 16l6-6 3 3 7-9" fill="none" stroke="#A0674B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Aufwaerts<b>Blick</b></a>
+ <a class="logo" href="#start"><img class="mono" src="img/logo-64.png" width="34" height="35" alt="AufwaertsBlick Logo"><span>Aufwaerts<b>Blick</b></span></a>
  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menü</button>
  <nav class="main" id="nav"><a href="kalender/" style="color:#A0674B;font-weight:700">Adventskalender</a><a href="#workbooks">Workbooks</a><a href="#ablauf">So funktioniert's</a><a href="#ueber">Über uns</a><a href="#fragen">Fragen</a><a href="#gratis">Gratis</a></nav>
 </div></header>
@@ -183,7 +184,7 @@ footer{background:var(--g);color:#d9d2c4;font-size:14.5px}footer a{color:#FAF9F7
 </main>
 
 <footer class="band" style="padding-block:40px"><div class="wrap">
- <div class="fcols"><div><div class="logo" style="color:#FAF9F7;margin-bottom:10px">Aufwaerts<b>Blick</b></div><p>Selbstcoaching-Workbooks für mehr Selbstwert im Alltag. Jeden Tag um 18:30 ein Impuls auf Instagram.</p></div>
+ <div class="fcols"><div><div class="logo" style="color:#FAF9F7;margin-bottom:10px"><img class="mono" src="img/logo-64.png" width="40" height="41" alt=""><span>Aufwaerts<b>Blick</b></span></div><p>Selbstcoaching-Workbooks für mehr Selbstwert im Alltag. Jeden Tag um 18:30 ein Impuls auf Instagram.</p></div>
  <div><h4>Shop</h4><ul><li><a href="#produkt-leiser-kritiker">Leiser Kritiker</a></li><li><a href="#produkt-grenzen">Grenzen ohne Schuld</a></li><li><a href="#produkt-paket">Selbstwert-Paket</a></li><li><a href="#produkt-feiertage">Feiertags-Survival-Kit</a></li></ul></div>
  <div><h4>Service</h4><ul><li><a href="#fragen">Häufige Fragen</a></li><li><a href="#impressum">Impressum</a></li><li><a href="#datenschutz">Datenschutz</a></li><li>Kontakt: aufwaertsblick@gmail.com</li></ul></div></div>
  <div class="copy">© 2026 AufwaertsBlick · Benjamin Arndt · Klosterstraße 12 · 33034 Brakel</div></div></footer>
