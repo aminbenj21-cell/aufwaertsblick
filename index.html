@@ -16,7 +16,8 @@
    PICTURE: echte Seiten aus den PDFs als gefächerte Hefte und Blätter-Galerien
    COLOUR and TYPE: Design v3: Weiß/Anthrazit, ein warmer Akzent (Ton), echte Fotos; Inter + Inter Tight
    LAYOUT: Shop-Startseite (Hero, Vertrauen, Probleme, Produkte, Ablauf, Vergleich, Über uns, FAQ) + Produkt-, Danke- und Rechtsseiten als Hash-Ansichten */
-:root{color-scheme:light dark;--bg:light-dark(#FAF9F7,#18211b);--bg2:light-dark(#F1EFEB,#202b23);--card:light-dark(#fff,#243029);--ink:light-dark(#18181A,#EFE8DC);--mut:light-dark(#6E6E73,#b8c3b5);--line:light-dark(#E4E2DE,#36433b);--g:#18181A;--gold:#A0674B;--sal:#5B6E52}
+:root{--bg:#FAF9F7;--bg2:#F1EFEB;--card:#fff;--ink:#18181A;--mut:#6E6E73;--line:#E4E2DE;--g:#18181A;--gold:#A0674B;--sal:#5B6E52}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--bg:light-dark(#FAF9F7,#18211b);--bg2:light-dark(#F1EFEB,#202b23);--card:light-dark(#fff,#243029);--ink:light-dark(#18181A,#EFE8DC);--mut:light-dark(#6E6E73,#b8c3b5);--line:light-dark(#E4E2DE,#36433b);--g:#18181A;--gold:#A0674B;--sal:#5B6E52}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -124,9 +125,13 @@ header.top .hbar{transition:padding .3s}header.top.mini .hbar{padding-block:6px}
 @media(max-width:760px){.logo{font-size:21px}.logo .mono{width:42px}.hero:before{width:260px;height:268px;left:auto;right:-70px;bottom:-60px}}
 /* v5: Adventsleiste, Verkaufsstatus */
 [id]{scroll-margin-top:90px}
+.advcard{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center;background:linear-gradient(135deg,#FFF6EC,#F3E2D2);color:#18181A;border:1px solid #EBCFB4;border-radius:18px;padding:20px;text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.advcard:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(0,0,0,.45)}.advcard img{border-radius:10px;aspect-ratio:9/16;object-fit:cover;width:150px;box-shadow:0 16px 28px -16px rgba(0,0,0,.6)}
+.advcard .tg{font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#A0674B}.advcard h2{margin:.3em 0 .4em}.advcard p{color:#5a3524;margin:0 0 14px}
+@media(max-width:600px){.advcard{grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px}.advcard img{width:96px}.advcard h2{font-size:22px}}
 .adv{display:block;background:linear-gradient(90deg,#A0674B,#7d4f39);color:#fff;text-decoration:none;font-size:14.5px;text-align:center;padding:9px 16px}.adv b{font-weight:700}.adv span{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .btn.soon{background:var(--bg2);color:var(--mut);box-shadow:none;cursor:default;border:1.5px dashed var(--line)}.btn.soon:hover{transform:none;filter:none}.btn.soon:after{display:none}
-.soonnote{font-size:14px;background:color-mix(in srgb,var(--sal) 12%,var(--card));border:1px solid color-mix(in srgb,var(--sal) 35%,var(--line));border-radius:12px;padding:12px 14px;margin-top:12px}.soonnote a{font-weight:600}
+.soonnote{font-size:14px;background:#EEF1EC;border:1px solid #CFD8CB;background:color-mix(in srgb,var(--sal) 12%,var(--card));border:1px solid color-mix(in srgb,var(--sal) 35%,var(--line));border-radius:12px;padding:12px 14px;margin-top:12px}.soonnote a{font-weight:600}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -150,6 +155,8 @@ header.top .hbar{transition:padding .3s}header.top.mini .hbar{padding-block:6px}
  </div></div>
 
  <div class="trust band" style="padding-block:26px"><div class="wrap tgrid" id="trust"></div></div>
+
+ <div class="band" id="advband" hidden style="padding-bottom:0"><div class="wrap"><a class="advcard" href="kalender/"><img id="advimg" alt="Heutiges Türchen im AufwärtsBlick-Adventskalender" loading="lazy"><div><div class="tg">Kostenloser Adventskalender</div><h2 id="advh">Heute ist ein Türchen offen</h2><p>Ein Satz, der dich stärkt, ein Impuls für 2 Minuten und ein Wert-Satz, der dich daran erinnert: Du bist mehr wert, als du gerade glaubst.</p><span class="btn sm">Türchen öffnen</span></div></a></div></div>
 
  <div class="band"><div class="wrap"><h2>Kennst du das?</h2>
   <p class="lead">Wenn du dich in einem dieser Sätze wiedererkennst, bist du hier richtig. Und du bist damit nicht allein.</p>
@@ -292,7 +299,8 @@ document.getElementById("grid").innerHTML = P.map(p => `
 
 const rows = [["Thema","Innerer Kritiker","Grenzen setzen","Beide + Tracker","Feiertage"],["Umfang","14 Tage · 26 S.","10 Tage · 21 S.","24 Tage · 66 S.","15 Seiten"],["Zeit pro Tag","10–15 Min.","10–15 Min.","10–15 Min.","ca. 30 Min. vorab"],["Extras","Übersetzungshilfe, Notfallkarte, Tagebuch","Satzbank, Gesprächsplan, Protokoll","alle + Tracker 2027","Notfallkarte, Absprache-Plan, Hilfsangebote"],["Preis","12 €","12 €","19 €","9 €"]];
 if (!VERKAUF_OFFEN) document.getElementById("soonGrid").hidden = false;
-{ const d = BERLIN.getDate(); if (BERLIN.getFullYear() === 2026 && BERLIN.getMonth() === 11 && d >= 5 && d <= 24) { const a = document.getElementById("adv"); a.innerHTML = `🎁 <b>Adventskalender:</b> Türchen ${d} ist offen – kostenlos. <span>Jetzt öffnen</span>`; a.hidden = false; } }
+{ const d = BERLIN.getDate(); if (BERLIN.getFullYear() === 2026 && BERLIN.getMonth() === 11 && d >= 5 && d <= 24) { const a = document.getElementById("adv"); a.innerHTML = `🎁 <b>Adventskalender:</b> Türchen ${d} ist offen – kostenlos. <span>Jetzt öffnen</span>`; a.hidden = false;
+  const nn = String(d).padStart(2, "0"); document.getElementById("advimg").src = `kalender/img/klein_${nn}.jpg`; document.getElementById("advh").textContent = `Heute offen: Türchen ${d}`; document.getElementById("advband").hidden = false; } }
 document.getElementById("cmp").innerHTML = `<thead><tr><th></th>${["Leiser Kritiker","Grenzen ohne Schuld","Selbstwert-Paket","Feiertags-Kit"].map(h => `<th>${h}</th>`).join("")}</tr></thead><tbody>` +
  rows.map(r => `<tr><td><b>${r[0]}</b></td>${r.slice(1).map(c => `<td>${c}</td>`).join("")}</tr>`).join("") +
  `<tr><td></td>${P.map(p => `<td><a class="btn sm" href="#produkt-${p.key}">Ansehen</a></td>`).join("")}</tr></tbody>`;
