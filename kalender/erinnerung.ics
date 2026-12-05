@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AufwaertsBlick//Adventskalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AufwärtsBlick Adventskalender
+BEGIN:VEVENT
+UID:adventskalender-2026@aufwaertsblick.netlify.app
+DTSTAMP:20261205T120000Z
+DTSTART:20261205T173000Z
+DTEND:20261205T174000Z
+RRULE:FREQ=DAILY;UNTIL=20261224T173000Z
+SUMMARY:🎁 AufwärtsBlick: dein Türchen ist offen
+DESCRIPTION:Dein heutiges Türchen: ein Satz und ein 2-Minuten-Impuls.\nhttps://aufwaertsblick.netlify.app/kalender/
+URL:https://aufwaertsblick.netlify.app/kalender/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dein AufwärtsBlick-Türchen ist offen
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
