@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Adventskalender">
 <link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/inter-tight-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="preload" href="../fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../fonts/fonts.css">
 <style>
 /* ===== Design-System: Tannengrün · Gold · Weinrot · Creme =====
    Radien: 20px (Karten) / 14px (innen, Bilder) / Pille (Buttons)
@@ -30,8 +30,12 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%}
 .w{max-width:1040px;margin:0 auto;padding:0 20px}
 .col{max-width:720px;margin-left:auto;margin-right:auto}
 h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;letter-spacing:-.015em;line-height:1.15;margin:0 0 .5em;text-wrap:balance}
-h1{font-size:clamp(34px,6.4vw,54px);letter-spacing:-.025em}
-h2{font-size:clamp(25px,3.6vw,32px)}
+[hidden]{display:none!important}
+h1,h2{font-family:Newsreader,"Iowan Old Style",Georgia,serif;font-weight:500;letter-spacing:-.012em;line-height:1.08}
+h1{font-size:clamp(38px,6.6vw,58px)}h1 em,h2 em{font-style:italic;font-weight:400}
+h2{font-size:clamp(28px,3.8vw,36px)}
+::selection{background:#F3D99B;color:#17201A}
+.notify{font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:3px}
 h3{font-size:20px;line-height:1.3}
 p{margin:0 0 1em}
 .eyebrow{display:block;font:600 12px/1.4 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);margin:0 0 10px}
@@ -60,6 +64,7 @@ header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;bac
 .hero{position:relative;padding:20px 0 0;max-width:720px}
 .hero .mk{position:absolute;right:-180px;top:-40px;width:320px;opacity:.08;pointer-events:none}
 .hero .sub{color:#D3DCD1;font-size:18px;line-height:1.6;max-width:56ch;margin:0 0 24px}
+body.offen .bekommst-w{display:none}
 .bekommst{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px;font-size:16px;color:#E2E7DE;max-width:56ch}
 .bekommst li{position:relative;padding-left:30px;line-height:1.5}.bekommst b{color:#fff;font-weight:600}
 .bekommst li:before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:rgba(201,162,74,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23EED9A2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
@@ -99,7 +104,7 @@ main{position:relative;margin-top:-56px}
 .wert .eyebrow{margin-bottom:6px}
 .mot{margin:0 0 24px;color:#3C433E;font-size:16.5px}
 .imp{margin:0 0 32px;padding:2px 0 2px 18px;border-left:3px solid var(--gold)}.imp p{margin:0;font-size:17px}
-.next{font-size:15px;color:var(--mut);margin:24px 0 0}.next b{color:var(--ink);font-variant-numeric:tabular-nums}.next a{color:var(--wine);font-weight:600}
+.next{font-size:15px;color:var(--mut);margin:24px 0 0}.next b{color:var(--ink);font-variant-numeric:tabular-nums}.next a{color:var(--wine);font-weight:600;display:inline-flex;align-items:center;min-height:44px}
 @media(min-width:820px){
  .today:not(.leer){grid-template-columns:300px minmax(0,1fr);gap:44px;padding:36px}
  .today .pic{position:sticky;top:84px;align-self:start}
@@ -127,7 +132,7 @@ details.more summary:after{content:"";width:10px;height:10px;border-right:2px so
 details.more[open] summary:after{transform:rotate(-135deg) translate(-2px,-2px)}
 .more-b{padding:0 18px 18px;font-size:16px}.more-b p{margin:0 0 12px}.more-b p:last-child{margin:0}
 .ueb-src{font-size:14.5px!important;color:var(--mut)}.ueb-src a,.pass a:not(.btn){color:var(--wine);font-weight:600}
-.k{border:1px solid var(--line);border-left:3px solid var(--wine);border-radius:var(--r2);padding:14px 18px;font-size:15.5px;background:var(--paper);margin-top:24px}
+.k{border:1px solid rgba(142,31,43,.35);border-radius:var(--r2);padding:14px 18px;font-size:15.5px;background:var(--paper);margin-top:24px}
 .pass{margin-top:32px}.pass h3{margin:0 0 8px;font-size:19px}.pass p{font-size:16px;margin:0 0 10px}.pass .anders{font-size:14.5px;color:var(--mut)}
 
 /* Türchen-Raster */
@@ -217,7 +222,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{tra
  header{padding-bottom:72px}
  .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
  .d .n{font-size:22px;left:7px;top:3px}.d.zu small{display:none}
- .d .neu{font-size:9.5px;padding:3px 6px;right:5px;bottom:5px}.d .ok{width:18px;height:18px;font-size:10px;right:5px;bottom:5px}
+ .d .neu{font-size:11px;padding:3px 6px;right:4px;bottom:4px}.d .ok{width:18px;height:18px;font-size:10px;right:5px;bottom:5px}
  .card.st{grid-template-columns:minmax(0,1fr) 76px}
  .wings b{font-size:48px}
  .sec,.cards,.hefte{margin-top:56px}
@@ -249,8 +254,8 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{tra
 <h1>Der AufwärtsBlick-Adventskalender</h1>
 <p class="sub">20 Türchen bis Heiligabend: jeden Tag ein Satz, der dich stärkt, ein kleiner Impuls und eine Mini-Übung aus unseren Workbooks. Jedes Türchen ist auch dein Handy-Hintergrund.</p>
 <div id="nkTeaser"></div>
-<h2 class="eyebrow" style="font-size:12px">Was du bekommst</h2>
-<ul class="bekommst"><li><b>20 Türchen</b> (5.–24.12.): Satz, Impuls und <b>Mini-Übung</b> (3–5 Min.)</li><li><b>Nikolaus-Geschenk:</b> 12 Kritiker-Sätze und was du antworten kannst – komplett aus „Leiser Kritiker“</li><li><b>Bonus:</b> 5 Sätze für schwierige Gespräche am Esstisch</li><li>Ohne Anmeldung, ohne Cookies, ohne Tracking</li></ul>
+<div class="bekommst-w"><h2 class="eyebrow" style="font-size:12px">Was du bekommst</h2>
+<ul class="bekommst"><li><b>20 Türchen</b> (5.–24.12.): Satz, Impuls und <b>Mini-Übung</b> (3–5 Min.)</li><li><b>Nikolaus-Geschenk:</b> 12 Kritiker-Sätze und was du antworten kannst – komplett aus „Leiser Kritiker“</li><li><b>Bonus:</b> 5 Sätze für schwierige Gespräche am Esstisch</li><li>Ohne Anmeldung, ohne Cookies, ohne Tracking</li></ul></div>
 <div class="prog" id="prog"></div></div></div></header>
 <main class="w">
 <section id="heute" class="today card" aria-live="polite"></section>
@@ -297,7 +302,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{tra
    <p>Im Heft außerdem: eine Skala für deinen Start und deinen Vergleich nach 14 Tagen, das Kritiker-Tagebuch, die Selbstmitgefühls-Pause, eine Notfallkarte zum Ausschneiden und ein 4-Wochen-Plan zum Dranbleiben. Methoden mit Quellen (u. a. Kristin Neff, Aaron T. Beck).</p>
    <p>Die Esstisch-Sätze sind 5 von 15 aus dem <b>„Feiertags-Survival-Kit“</b> (15 Seiten, 9 €). Im ganzen Kit: Erwartungs-Check, „Ich bleibe bis …“-Planer, Energie-Budget, Absprache mit deiner Begleitung, Ausstieg in 4 Schritten, Notfallkarte fürs Handy und Seiten für Feiertage allein oder mit Trauer.</p>
   </div></details>
-  <p class="vk-zu"><b>Ehrlich gesagt:</b> Kaufen kannst du beides noch nicht – wir warten auf die Freigabe durch unseren Zahlungsanbieter. Sobald es so weit ist, sagen wir es zuerst auf <a href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">Instagram @aufwaertsblick</a>. Hineinblättern kannst du schon.</p>
+  <p class="vk-zu">Beides ist bald erhältlich – hineinblättern kannst du schon. <a class="notify" href="mailto:aufwaertsblick@gmail.com?subject=Bitte%20Bescheid%20geben%3A%20Workbooks&amp;body=Hallo%20Aufw%C3%A4rtsBlick%2C%20bitte%20schreibt%20mir%20kurz%2C%20sobald%20die%20Workbooks%20erh%C3%A4ltlich%20sind.">Per E-Mail Bescheid bekommen</a></p>
   <div class="btns"><a class="btn sm" href="../#produkt-leiser-kritiker">In „Leiser Kritiker“ blättern</a><a class="btn o sm" href="../#produkt-feiertage">Ins Feiertags-Kit blättern</a></div>
  </div>
 </section>
@@ -319,9 +324,9 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{tra
   <div class="heft card"><h3>Feiertags-Survival-Kit</h3><div class="pr">9 €<span>bald erhältlich</span></div><p>15 Seiten. Vorher planen, währenddessen bei dir bleiben, danach freundlich zurückschauen. Mit 15 Sätzen für den Esstisch und Notfallkarte fürs Handy.</p><a class="btn o sm" href="../#produkt-feiertage">Ins Heft blättern</a></div>
   <div class="heft card"><h3>Selbstwert-Paket</h3><div class="pr">19 €<span>bald erhältlich</span></div><p>Leiser Kritiker + Grenzen ohne Schuld + Bonus: Gewohnheits-Tracker 2027.</p><a class="btn o sm" href="../#produkt-paket">Ins Paket blättern</a></div>
  </div>
- <p class="ehrlich panel col vk-zu" style="margin-left:0"><b>Ehrlich gesagt:</b> Kaufen kannst du die Hefte noch nicht – wir warten auf die Freigabe durch unseren Zahlungsanbieter Digistore24. Sobald es so weit ist, sagen wir es zuerst auf <a href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">Instagram @aufwaertsblick</a>. Bis dahin: reinblättern und hier jeden Tag ein Türchen mit Mini-Übung öffnen.</p>
+ <p class="ehrlich panel col vk-zu" style="margin-left:0"><b>Bald erhältlich.</b> Wir warten auf die Freigabe durch unseren Zahlungsanbieter Digistore24. <a class="notify" href="mailto:aufwaertsblick@gmail.com?subject=Bitte%20Bescheid%20geben%3A%20Workbooks&amp;body=Hallo%20Aufw%C3%A4rtsBlick%2C%20bitte%20schreibt%20mir%20kurz%2C%20sobald%20die%20Workbooks%20erh%C3%A4ltlich%20sind.">Per E-Mail Bescheid bekommen</a> – bis dahin jeden Tag ein Türchen mit Mini-Übung.</p>
 </section>
-<p class="closing">Du bist mehr wert, als dein innerer Kritiker dir erzählt. 💛</p>
+<p class="closing">Du bist mehr wert, als dein innerer Kritiker dir erzählt.</p>
 <div class="k wichtig"><b>Wichtig:</b> Die Impulse sind Selbstcoaching und ersetzen keine Therapie. Wenn es dir sehr schlecht geht: TelefonSeelsorge 0800 111 0 111 oder 0800 111 0 222 (kostenlos, rund um die Uhr), 142 (AT), 143 (CH), Notruf 112.</div>
 </main>
 <dialog id="dl" aria-labelledby="dq"><button class="x" id="dx" aria-label="Schließen">×</button><div class="m"><div class="pic"><div class="frame"><img id="di" alt="" width="1080" height="1920"></div><div class="pic-actions" id="da"></div></div><div class="mt" id="dm"></div></div></dialog>
@@ -397,7 +402,7 @@ function waBtn(n){const t=T.find(x=>x.tag===n);const txt=`Schau mal, ein kostenl
 function aktionen(n){return `<a class="btn sm" href="img/tuerchen_${p(n)}.jpg" download="AufwaertsBlick_Tuerchen_${p(n)}.jpg">Als Handy-Hintergrund speichern</a><button class="btn o sm" type="button" data-share="${n}">Teilen</button>${waBtn(n)}${IG||IOS?'<p class="hint">Tipp fürs iPhone: Bild gedrückt halten und „Zu Fotos hinzufügen“ wählen – dann kannst du es als Hintergrund einstellen.</p>':""}`;}
 
 function inhalt(t,dialog){
- const wb=WB[t.tag],w=WBT[wb];
+ let wb=(U[t.tag]&&U[t.tag].wb)||WB[t.tag];if(wb==="feiertage"&&t.tag>=24)wb="paket";const w=WBT[wb];
  return `<span class="eyebrow">Türchen ${t.tag} · ${t.tag}. Dezember</span>
  <blockquote class="quote"><p class="q" ${dialog?'id="dq"':''}>„${esc(t.satz)}“</p>${t.quelle==="buch"?'<cite>Satz aus „Trotz allem – aufwärts“</cite>':""}</blockquote>
  <div class="wert"><span class="eyebrow">Dein Wert-Satz</span>${W[t.tag]}</div>
@@ -405,7 +410,7 @@ function inhalt(t,dialog){
  <div class="imp"><span class="eyebrow">Dein Impuls für heute</span><p>${esc(t.impuls)}</p></div>
  ${uebung(t.tag)}
  ${t.krise?'<div class="k">Wenn es dir gerade sehr schlecht geht: TelefonSeelsorge 0800 111 0 111 (kostenlos, rund um die Uhr) · Notruf 112. Du bist nicht allein.</div>':""}
- ${w?`<div class="pass panel"><span class="eyebrow">Passend zu diesem Türchen</span><h3>${w[0]}</h3><p>${w[1]}</p>${wb==="start"?"":`<p class="anders"><b>Anders als ein Spruch:</b> Ein Satz tut kurz gut. Ein Workbook gibt dir jeden Tag eine Übung und Raum zum Aufschreiben, damit sich etwas festigt. Kein Wundermittel und kein Ersatz für Therapie.</p>${VERKAUF_OFFEN?"":`<p class="anders"><b>Ehrlich gesagt:</b> Kaufen kannst du es noch nicht – wir warten auf die Freigabe durch unseren Zahlungsanbieter. Sobald es so weit ist, sagen wir es zuerst auf Instagram. Hineinblättern kannst du schon.</p>`}`}<div class="btns">${wb==="start"?`<a class="btn sm" href="${w[2]}">${w[3]}</a><a class="btn o sm" href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">@aufwaertsblick folgen</a>`:`<a class="btn sm" href="../#produkt-${wb}">${VERKAUF_OFFEN?"Ansehen":"Ins Heft blättern"}</a><a class="btn o sm" href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">@aufwaertsblick folgen</a>`}</div></div>`:""}`;
+ ${w?`<div class="pass panel"><span class="eyebrow">Passend zu diesem Türchen</span><h3>${w[0]}</h3><p>${w[1]}</p>${wb==="start"?"":`<p class="anders"><b>Anders als ein Spruch:</b> Ein Satz tut kurz gut. Ein Workbook gibt dir jeden Tag eine Übung und Raum zum Aufschreiben, damit sich etwas festigt. Kein Wundermittel und kein Ersatz für Therapie.</p>${VERKAUF_OFFEN?"":`<p class="anders">Noch nicht kaufbar, hineinblättern geht schon. <a class="notify" href="mailto:aufwaertsblick@gmail.com?subject=Bitte%20Bescheid%20geben%3A%20Workbooks&amp;body=Hallo%20Aufw%C3%A4rtsBlick%2C%20bitte%20schreibt%20mir%20kurz%2C%20sobald%20die%20Workbooks%20erh%C3%A4ltlich%20sind.">Per E-Mail Bescheid bekommen</a></p>`}`}<div class="btns">${wb==="start"?`<a class="btn sm" href="${w[2]}">${w[3]}</a><a class="btn o sm" href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">@aufwaertsblick folgen</a>`:`<a class="btn sm" href="../#produkt-${wb}">${VERKAUF_OFFEN?"Ansehen":"Ins Heft blättern"}</a><a class="btn o sm" href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">@aufwaertsblick folgen</a>`}</div></div>`:""}`;
 }
 
 /* Fortschritt: wie viele Türchen du schon geöffnet hast (localStorage "ab_seen") */
@@ -422,8 +427,11 @@ if(heute<5){const d=new Date(2026,11,5),t=new Date(now.getFullYear(),now.getMont
 else{const n=Math.min(heute,24),t=T.find(x=>x.tag===n);
  H.innerHTML=`<div class="pic"><span class="badge">${heute>24?"Türchen 24":"Heute geöffnet"}</span><div class="frame"><img src="img/tuerchen_${p(n)}.jpg" width="1080" height="1920" alt="Türchen ${n}: ${esc(t.satz)}" fetchpriority="high">${seen.includes(n)?"":`<div class="wings" id="wings"><i style="background-image:url(img/zu_${p(n)}.jpg)"></i><i style="background-image:url(img/zu_${p(n)}.jpg)"></i><b>${p(n)}</b></div>`}</div><div class="pic-actions">${aktionen(n)}</div></div>
  <div class="tx">${inhalt(t,false)}${heute<24?`<p class="next">Nächstes Türchen in <b id="cd">${countdown()}</b> · <a href="erinnerung.ics">Erinnerung einrichten</a></p>`:""}</div>`;
- if($("wings")){const wg=$("wings");setTimeout(()=>{wg.classList.add("auf");funken(wg.parentNode);setTimeout(()=>wg.remove(),1400)},650)}
- markSeen(n);
+ document.body.classList.add("offen");
+ if($("wings")){const wg=$("wings");const go=()=>{wg.classList.add("auf");funken(wg.parentNode);setTimeout(()=>wg.remove(),1400);markSeen(n)};
+  if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();setTimeout(go,350)}},{threshold:.35});io.observe(wg);setTimeout(()=>{if(document.body.contains(wg)&&!wg.classList.contains("auf")){io.disconnect();markSeen(n)}},20000)}
+  else setTimeout(go,650)}
+ else markSeen(n);
  if($("cd"))setInterval(()=>{$("cd").textContent=countdown()},30000);
  /* Sticky-Leiste (mobil): erscheint, sobald der Kopfbereich weggescrollt ist */
  const tb=$("topbar");$("tbA").innerHTML=`<a class="btn l" href="#heute" tabindex="-1">Türchen heute</a><button class="btn o" type="button" data-share="${n}" tabindex="-1">Teilen</button>`;
