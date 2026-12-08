@@ -1,7 +1,7 @@
 {
   "name": "AufwärtsBlick Adventskalender",
   "short_name": "Adventskalender",
-  "description": "Bis Heiligabend jeden Tag ein Satz, der dich stärkt, und eine 3-Minuten-Übung. Kostenlos, ohne Anmeldung.",
+  "description": "Bis Heiligabend jeden Tag ein Satz, der dich stärkt, und eine kleine Übung. Kostenlos, ohne Anmeldung.",
   "lang": "de",
   "start_url": "/kalender/?app=1",
   "scope": "/",
