@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:AufwärtsBlick Adventskalender
 BEGIN:VEVENT
 UID:adventskalender-2026@aufwaertsblick.netlify.app
-DTSTAMP:20261205T120000Z
-DTSTART:20261205T173000Z
-DTEND:20261205T174000Z
-RRULE:FREQ=DAILY;UNTIL=20261224T173000Z
+DTSTAMP:20261208T160000Z
+DTSTART:20261205T061500Z
+DTEND:20261205T062500Z
+RRULE:FREQ=DAILY;UNTIL=20261224T061500Z
 SUMMARY:🎁 AufwärtsBlick: dein Türchen ist offen
 DESCRIPTION:Dein heutiges Türchen: ein Satz und ein 2-Minuten-Impuls.\nhttps://aufwaertsblick.netlify.app/kalender/
 URL:https://aufwaertsblick.netlify.app/kalender/
