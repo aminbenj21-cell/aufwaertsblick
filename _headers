@@ -1,2 +1,23 @@
+# Rekonstruiert aus dem Live-Stand vom 06.12.2026 (Netlify)
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/kalender/
+  Cache-Control: no-cache
+/kalender/index.html
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+  Content-Type: application/manifest+json; charset=utf-8
 /kalender/erinnerung.ics
+  Cache-Control: no-cache
   Content-Type: text/calendar; charset=utf-8
+/img/*
+  Cache-Control: public, max-age=2592000
+/kalender/img/*
+  Cache-Control: public, max-age=2592000
+/media/*
+  Cache-Control: public, max-age=3600
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

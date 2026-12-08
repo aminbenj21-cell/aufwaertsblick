@@ -1,130 +1,331 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>AufwärtsBlick Adventskalender – 20 Türchen bis Heiligabend</title>
-<meta name="description" content="Kostenlos vom 5. bis 24. Dezember: jeden Tag ein stärkender Satz, ein 2-Minuten-Impuls und ein Handy-Hintergrund. Ohne Anmeldung.">
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=8ea4b1e0-a7cf-4301-abf6-910199d07c79
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AufwärtsBlick Adventskalender – 20 Türchen mit Mini-Übungen + Nikolaus-Geschenk</title>
+<meta name="description" content="Kostenlos vom 5. bis 24. Dezember: jeden Tag ein stärkender Satz, ein Impuls und eine Mini-Übung aus unseren Workbooks. Nikolaus-Geschenk: 12 Kritiker-Sätze und was du antworten kannst. Ohne Anmeldung.">
 <link rel="canonical" href="https://aufwaertsblick.netlify.app/kalender/">
-<meta name="theme-color" content="#18181A">
+<meta name="theme-color" content="#0C2116">
 <meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:site_name" content="AufwärtsBlick">
-<meta property="og:title" content="Der AufwärtsBlick-Adventskalender – 20 Türchen für mehr Selbstwert">
-<meta property="og:description" content="Jeden Tag ein Satz, der dich stärkt, und ein kleiner Impuls für deinen Tag. Kostenlos, ohne Anmeldung.">
+<meta property="og:title" content="🎄 Dein Adventskalender für mehr Selbstwert – gratis">
+<meta property="og:description" content="Bis Heiligabend jeden Tag ein Satz, der dich stärkt, und eine 3-Minuten-Übung aus unseren Workbooks. Dazu das Nikolaus-Geschenk für deinen inneren Kritiker. Ohne Anmeldung.">
 <meta property="og:url" content="https://aufwaertsblick.netlify.app/kalender/">
-<meta property="og:image" content="https://aufwaertsblick.netlify.app/kalender/img/tuerchen_05.jpg"><meta property="og:image:width" content="1080"><meta property="og:image:height" content="1920">
+<meta property="og:image" content="https://aufwaertsblick.netlify.app/img/og-advent.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Der AufwärtsBlick-Adventskalender: 20 Türchen bis Heiligabend">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../img/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Adventskalender">
 <link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../fonts/inter-tight-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../fonts/fonts.css">
 <style>
-:root{--ink:#18181A;--mut:#6E6E73;--line:#E4E2DE;--bg:#FAF9F7;--a:#A0674B;--sand:#F2C9A0;--sal:#5B6E52}*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
-a{color:inherit}img{display:block;max-width:100%}.w{max-width:1080px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0 0 .4em;text-wrap:balance}
-h1{font-size:clamp(32px,6vw,56px)}h2{font-size:clamp(24px,3.4vw,32px)}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 12px}
-header{position:relative;overflow:hidden;background:radial-gradient(700px 360px at 90% 10%,rgba(160,103,75,.42),transparent 62%),radial-gradient(600px 320px at 0% 110%,rgba(91,110,82,.4),transparent 60%),#18181A;color:#fff}
-.nav{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:12px}.nav a{text-decoration:none;font-weight:600}
-.lg{display:flex;align-items:center;gap:10px;font:600 23px "Inter Tight",Inter,sans-serif}.lg img{filter:drop-shadow(0 2px 6px rgba(160,103,75,.4));transition:transform .5s}.lg:hover img{transform:rotate(-6deg) scale(1.06)}
-.hero{position:relative;overflow:hidden;padding:36px 0 44px}.hero .mk{position:absolute;right:-40px;top:-30px;width:300px;opacity:.12;pointer-events:none}
-.hero p{color:#d7d4cf;max-width:620px;font-size:18px;margin:0 0 18px}
-.tag{font:600 12px Inter,sans-serif;letter-spacing:.18em;color:var(--a);text-transform:uppercase}
-.prog{display:flex;align-items:center;gap:12px;max-width:520px;font-size:14px;color:#d7d4cf}.bar{flex:1;height:6px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--sand));border-radius:9px}
-.btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:8px;padding:0 22px;border-radius:999px;background:var(--a);color:#fff;text-decoration:none;font:600 15px Inter,sans-serif;border:0;cursor:pointer;transition:transform .2s,filter .2s,box-shadow .25s;box-shadow:0 8px 18px -10px rgba(160,103,75,.8)}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.o{background:none;border:1.5px solid currentColor;color:inherit;box-shadow:none}.btn.l{background:#fff;color:var(--ink)}
+/* ===== Design-System: Tannengrün · Gold · Weinrot · Creme =====
+   Radien: 20px (Karten) / 14px (innen, Bilder) / Pille (Buttons)
+   Abstände: 4 · 8 · 12 · 16 · 24 · 32 · 48 · 64
+   Kartenstile: .card (hell) und .card.dark (grün) – sonst nichts */
+:root{--g900:#0C2116;--g800:#14321F;--g700:#1E4A31;--gold:#C9A24A;--gold-l:#EED9A2;--gold-d:#7A5A14;--wine:#8E1F2C;--wine-d:#6E1621;
+ --cream:#F6F1E7;--paper:#FFFDF9;--tint:#F8F3E9;--ink:#1B211D;--mut:#555C56;--line:#E6DCCA;
+ --r:20px;--r2:14px;--sh:0 1px 2px rgba(16,33,22,.05),0 16px 36px -22px rgba(16,33,22,.38);--a:var(--wine);--sand:var(--gold-l)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,sans-serif;padding-bottom:96px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.col{max-width:720px;margin-left:auto;margin-right:auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;letter-spacing:-.015em;line-height:1.15;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(34px,6.4vw,54px);letter-spacing:-.025em}
+h2{font-size:clamp(25px,3.6vw,32px)}
+h3{font-size:20px;line-height:1.3}
+p{margin:0 0 1em}
+.eyebrow{display:block;font:600 12px/1.4 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);margin:0 0 10px}
+.dark .eyebrow,header .eyebrow,.wert .eyebrow{color:var(--gold-l)}
+.mut{color:var(--mut)}.hint{font-size:14.5px;color:var(--mut);margin:12px 0 0}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px 14px;border-radius:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Buttons */
+.btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:8px;padding:0 22px;border-radius:999px;background:var(--wine);color:#fff;text-decoration:none;font:600 15.5px/1.2 Inter,sans-serif;border:1.5px solid var(--wine);cursor:pointer;text-align:center;transition:background .2s,transform .2s,box-shadow .2s;box-shadow:0 10px 20px -14px rgba(142,31,44,.9)}
+.btn:hover{background:var(--wine-d);transform:translateY(-1px)}
+.btn.wa{background:#1F8F4E;color:#fff;border-color:#1F8F4E}.btn.wa:hover{background:#18763F}
+.btn.o{background:transparent;color:var(--g800);border-color:rgba(20,50,31,.35);box-shadow:none}.btn.o:hover{background:rgba(20,50,31,.06)}
+.dark .btn.o,header .btn.o,.topbar .btn.o{color:var(--gold-l);border-color:rgba(238,217,162,.5)}.dark .btn.o:hover{background:rgba(238,217,162,.08)}
+.btn.l{background:var(--gold-l);border-color:var(--gold-l);color:var(--g900);box-shadow:none}.btn.l:hover{background:#F6E6BD}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-:focus-visible{outline:3px solid var(--a);outline-offset:3px}
-/* Heute */
-.today{margin:-26px 0 0;position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 50px -34px rgba(0,0,0,.5);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);overflow:hidden}
-.today .pic{position:relative;background:#2a2a2d;overflow:hidden}.today .pic img{width:100%;height:100%;max-height:540px;object-fit:cover}
-.today .pic .badge{position:absolute;left:14px;top:14px;background:var(--a);color:#fff;font:600 12px Inter,sans-serif;letter-spacing:.08em;padding:4px 11px;border-radius:99px;animation:pl 2.4s ease-in-out infinite}
-@keyframes pl{0%,100%{box-shadow:0 0 0 0 rgba(242,201,160,.7)}50%{box-shadow:0 0 0 8px rgba(242,201,160,0)}}
-.today .tx{padding:clamp(22px,3vw,36px)}.q{font:700 clamp(22px,2.6vw,28px)/1.25 "Inter Tight",Inter,sans-serif;margin:8px 0 16px}
-.imp{background:#F4F2EF;border-left:4px solid var(--sal);border-radius:10px;padding:14px 16px;margin:0 0 6px}.src{font-size:13px;color:var(--mut);margin:6px 0 0}
-.next{font-size:14px;color:var(--mut);margin-top:16px}.next b{color:var(--ink);font-variant-numeric:tabular-nums}
-.more{font-size:14.5px;margin-top:14px}.more a{color:var(--a);font-weight:600}
-.k{background:#F4F2EF;border-radius:10px;padding:12px 14px;font-size:14px;margin-top:16px}
-.hint{font-size:13px;color:var(--mut);margin-top:10px}
-.soon{display:flex;gap:16px;align-items:center;padding:26px}.soon b{font:700 46px "Inter Tight",sans-serif;color:var(--a);min-width:70px;text-align:center}
-/* Raster */
-.sec{margin:44px 0 0}.sec>p{color:var(--mut);margin:0 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
-.d{position:relative;aspect-ratio:3/4;border:0;padding:0;cursor:pointer;overflow:hidden;background:#2a2a2d;color:#fff;font:inherit;border-radius:10px;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
-.d img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.d:not(:disabled):hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 20px 30px -20px rgba(0,0,0,.6)}.d:not(:disabled):hover img{transform:scale(1.05)}
-.d .n{position:absolute;left:10px;top:6px;font:500 34px "Inter Tight",sans-serif;text-shadow:0 1px 8px rgba(0,0,0,.45)}
-.d.offen img{object-position:center top}
-.d.zu{background:repeating-linear-gradient(135deg,#232326 0 12px,#2a2a2d 12px 24px);cursor:default}.d.zu .n{opacity:.85}
-.d.zu small{position:absolute;left:10px;right:10px;bottom:8px;font-size:11.5px;color:#bbb;line-height:1.3}
-.d.zu:after{content:"";position:absolute;right:10px;top:12px;width:16px;height:16px;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F2C9A0' stroke-width='1.8'%3E%3Cpath d='M12 2l2.6 6.4L21 9l-5 4.4L17.4 20 12 16.6 6.6 20 8 13.4 3 9l6.4-.6z'/%3E%3C/svg%3E") center/contain no-repeat}
-.d.morgen{outline:1.5px dashed var(--sand);outline-offset:2px}
-.d.heute{outline:2.5px solid var(--a);outline-offset:3px}
-.d .ok{position:absolute;right:8px;bottom:8px;width:22px;height:22px;border-radius:50%;background:var(--sal);display:grid;place-items:center;font-size:13px;font-weight:700}
-.d .neu{position:absolute;right:8px;bottom:8px;background:var(--a);font:600 11px Inter,sans-serif;padding:2px 8px;border-radius:99px}
-/* Karten */
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:44px 0}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
-.card.st{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:18px;align-items:center;background:var(--sal);color:#fff;border:0}
-.card.st img{border-radius:3px 8px 8px 3px;box-shadow:0 14px 24px -12px rgba(0,0,0,.6);transform:rotate(3deg)}
-.card ol{padding-left:1.2em;margin:.4em 0 0}.card li{margin:.25em 0}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--mut)}
+
+/* Kopfbereich */
+header{position:relative;overflow:hidden;color:#F1EEE6;background:radial-gradient(720px 380px at 96% -4%,rgba(201,162,74,.2),transparent 62%),radial-gradient(620px 400px at -12% 112%,rgba(142,31,44,.32),transparent 62%),linear-gradient(180deg,var(--g800),var(--g900));padding-bottom:80px}
+header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,162,74,.55),transparent)}
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.nav{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:12px}
+.lg{display:flex;align-items:center;gap:10px;font:600 21px "Inter Tight",Inter,sans-serif;text-decoration:none;min-height:44px}.lg img{width:40px;height:auto}.lg b{color:var(--gold-l);font-weight:600}
+.navl{display:flex;gap:4px}.navx{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--gold-l);font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap;border-radius:999px}.navx:hover{background:rgba(238,217,162,.1)}
+.hero{position:relative;padding:20px 0 0;max-width:720px}
+.hero .mk{position:absolute;right:-180px;top:-40px;width:320px;opacity:.08;pointer-events:none}
+.hero .sub{color:#D3DCD1;font-size:18px;line-height:1.6;max-width:56ch;margin:0 0 24px}
+.bekommst{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px;font-size:16px;color:#E2E7DE;max-width:56ch}
+.bekommst li{position:relative;padding-left:30px;line-height:1.5}.bekommst b{color:#fff;font-weight:600}
+.bekommst li:before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:50%;background:rgba(201,162,74,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23EED9A2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.prog{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;max-width:560px;font-size:15px;color:#D3DCD1}.prog b{color:#fff;font-variant-numeric:tabular-nums}
+.bar{flex:1 1 160px;height:6px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--gold),var(--gold-l));transition:width .8s ease}
+.nk-teaser{display:flex;gap:14px;align-items:center;margin:0 0 24px;padding:14px 18px;border-radius:var(--r2);background:linear-gradient(135deg,var(--wine),var(--wine-d));border:1px solid rgba(238,217,162,.4);color:#fff;text-decoration:none;max-width:560px;box-shadow:0 14px 30px -18px rgba(0,0,0,.8)}
+.nk-teaser .e{font-size:28px;line-height:1;flex:none}.nk-teaser b{display:block;font:700 17px/1.3 "Inter Tight",Inter,sans-serif}.nk-teaser span{font-size:15px;line-height:1.45;color:#F6E9E4}.nk-teaser u{white-space:nowrap;color:var(--gold-l)}
+.nk-klein{display:inline-flex;align-items:center;min-height:44px;margin:0 0 16px;color:var(--gold-l);font-weight:600;font-size:15.5px}
+
+/* Sticky-Leiste (nach dem Kopfbereich) */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(12,33,22,.94);color:#F1EEE6;border-bottom:1px solid rgba(201,162,74,.28);transform:translateY(-105%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+@supports (backdrop-filter:blur(8px)){.topbar{background:rgba(12,33,22,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}}
+.topbar.show{transform:none;visibility:visible;transition:transform .3s ease}
+.topbar .w{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;padding-top:env(safe-area-inset-top)}
+.topbar .tb-n{font:600 16px "Inter Tight",Inter,sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}.topbar .tb-n img{width:28px;height:auto}
+.topbar .tb-a{display:flex;gap:8px}.topbar .btn{min-height:44px;padding:0 16px;font-size:14.5px;white-space:nowrap}@media(max-width:400px){.topbar .tb-n span{display:none}}
+
+/* Karten (genau zwei Stile) */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:clamp(20px,4vw,32px)}
+.card.dark{background:radial-gradient(420px 240px at 100% 0%,rgba(201,162,74,.16),transparent 65%),linear-gradient(160deg,var(--g800),var(--g900));color:#E9EDE5;border-color:transparent}
+.card.dark h2,.card.dark h3{color:#fff}
+.panel{background:var(--tint);border:1px solid var(--line);border-radius:var(--r2);padding:18px 20px}
+
+/* Heute-Türchen */
+main{position:relative;margin-top:-56px}
+.today{display:grid;gap:28px;max-width:1000px;margin:0 auto}
+.today .soon{display:flex;gap:18px;align-items:center}.soon b{font:700 48px "Inter Tight",sans-serif;color:var(--wine);min-width:64px;text-align:center}
+.frame{position:relative;width:fit-content;max-width:100%;margin:0 auto;border-radius:var(--r2);overflow:hidden;background:var(--g900);box-shadow:0 22px 44px -24px rgba(12,33,22,.7);isolation:isolate}
+.frame img{height:min(58vh,500px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:contain}
+.badge{display:table;margin:0 auto 12px;background:var(--wine);color:#fff;font:600 12px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:99px;border:1px solid rgba(201,162,74,.6)}
+.pic-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}.pic-actions .hint{flex-basis:100%;text-align:center;margin-top:4px}
+.tx{max-width:64ch}
+.quote{margin:0 0 24px}
+.q{font:700 clamp(25px,3.2vw,31px)/1.25 "Inter Tight",Inter,sans-serif;letter-spacing:-.018em;color:var(--g900);margin:0 0 10px;text-wrap:balance}
+.quote cite{font-style:normal;font-size:14.5px;color:var(--mut)}
+.wert{position:relative;margin:0 0 24px;padding:18px 20px 18px 22px;border-radius:var(--r2);background:linear-gradient(150deg,var(--g700),var(--g800));color:#F6F0E2;font:600 18.5px/1.45 "Inter Tight",Inter,sans-serif;box-shadow:inset 3px 0 0 var(--gold)}
+.wert .eyebrow{margin-bottom:6px}
+.mot{margin:0 0 24px;color:#3C433E;font-size:16.5px}
+.imp{margin:0 0 32px;padding:2px 0 2px 18px;border-left:3px solid var(--gold)}.imp p{margin:0;font-size:17px}
+.next{font-size:15px;color:var(--mut);margin:24px 0 0}.next b{color:var(--ink);font-variant-numeric:tabular-nums}.next a{color:var(--wine);font-weight:600}
+@media(min-width:820px){
+ .today:not(.leer){grid-template-columns:300px minmax(0,1fr);gap:44px;padding:36px}
+ .today .pic{position:sticky;top:84px;align-self:start}
+ .today .frame{width:100%}.today .frame img{width:100%;height:auto}
+}
+
+/* Mini-Übung */
+.ueb{border-top:1px solid var(--line);padding-top:28px}
+.ueb-k{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;align-items:baseline}.ueb-k .eyebrow{margin-bottom:6px}
+.min{font-size:14px;color:var(--mut)}
+.ueb h3{margin:0 0 8px;font-size:clamp(20px,2.6vw,23px)}
+.ueb .lead{color:#3C433E;margin:0 0 12px}
+.steps{list-style:none;counter-reset:s;margin:0 0 4px;padding:0}
+.steps li{counter-increment:s;position:relative;margin:0;padding:14px 0 14px 44px;border-top:1px solid var(--line);line-height:1.55}
+.steps li:first-child{border-top:0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:50%;background:var(--g800);color:var(--gold-l);display:grid;place-items:center;font:600 14px/1 "Inter Tight",Inter,sans-serif}
+.steps.opt li:before{content:"";background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237A5A14' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat;border:1px solid var(--line)}
+.steps b{font-weight:600;color:var(--g900)}
+.tip{margin:12px 0 0;padding:2px 0 2px 14px;border-left:3px solid var(--gold);font-size:16px}
+.ueb [aria-pressed="true"]{background:var(--g700);border-color:var(--g700);color:#fff;box-shadow:none}
+details.more{margin-top:20px;border:1px solid var(--line);border-radius:var(--r2);background:var(--tint)}
+details.more summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:0 18px;cursor:pointer;font-weight:600;font-size:15.5px;color:var(--g800);list-style:none;border-radius:var(--r2)}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary:after{content:"";width:10px;height:10px;border-right:2px solid var(--gold-d);border-bottom:2px solid var(--gold-d);transform:rotate(45deg) translate(-2px,-2px);transition:transform .25s}
+details.more[open] summary:after{transform:rotate(-135deg) translate(-2px,-2px)}
+.more-b{padding:0 18px 18px;font-size:16px}.more-b p{margin:0 0 12px}.more-b p:last-child{margin:0}
+.ueb-src{font-size:14.5px!important;color:var(--mut)}.ueb-src a,.pass a:not(.btn){color:var(--wine);font-weight:600}
+.k{border:1px solid var(--line);border-left:3px solid var(--wine);border-radius:var(--r2);padding:14px 18px;font-size:15.5px;background:var(--paper);margin-top:24px}
+.pass{margin-top:32px}.pass h3{margin:0 0 8px;font-size:19px}.pass p{font-size:16px;margin:0 0 10px}.pass .anders{font-size:14.5px;color:var(--mut)}
+
+/* Türchen-Raster */
+.sec{max-width:1000px;margin:72px auto 0}.sec>header,.sec .shead{max-width:720px}
+.shead p{color:var(--mut);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:14px}
+.d{position:relative;aspect-ratio:3/4;border:0;padding:0;cursor:pointer;overflow:hidden;background:var(--g800);color:#fff;font:inherit;border-radius:var(--r2);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;box-shadow:0 8px 18px -14px rgba(12,33,22,.6)}
+.d img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.d:not(:disabled):hover{transform:translateY(-3px);box-shadow:0 20px 30px -20px rgba(12,33,22,.7)}.d:not(:disabled):hover img{transform:scale(1.04)}
+.d .n{position:absolute;left:10px;top:6px;z-index:1;font:600 30px "Inter Tight",sans-serif;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.d.zu{background:var(--g800) center/cover no-repeat;cursor:default}
+.d.zu:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,33,22,.25),rgba(12,33,22,.7));z-index:0}
+.d.zu .rib{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent calc(50% - 2px),rgba(201,162,74,.6) calc(50% - 2px),rgba(201,162,74,.6) calc(50% + 2px),transparent calc(50% + 2px)),linear-gradient(0deg,transparent calc(50% - 2px),rgba(201,162,74,.6) calc(50% - 2px),rgba(201,162,74,.6) calc(50% + 2px),transparent calc(50% + 2px))}
+.d.zu small{position:absolute;left:50%;bottom:8px;translate:-50% 0;z-index:1;white-space:nowrap;background:rgba(12,33,22,.8);color:#F1E7CF;font-size:11.5px;line-height:1.3;padding:3px 9px;border-radius:99px}
+.d.morgen{outline:1.5px dashed var(--gold);outline-offset:3px}
+.d.heute{outline:2.5px solid var(--gold);outline-offset:3px}
+.d .ok,.d .neu{position:absolute;right:8px;bottom:8px;z-index:1}
+.d .ok{width:22px;height:22px;border-radius:50%;background:var(--g700);border:1px solid rgba(238,217,162,.6);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--gold-l)}
+.d .neu{background:var(--wine);font:600 11px/1 Inter,sans-serif;padding:4px 8px;border-radius:99px}
+
+/* Nikolaus */
+.niko{max-width:760px;margin:40px auto 0}
+.niko h2{margin:0 0 12px}.niko h3{font-size:20px;margin:40px 0 8px}
+.niko-lead{margin:0 0 20px;color:#3C433E}
+.ue-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ue-list li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ue-list small,.tisch small{display:block;font:600 11px/1.4 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:3px}
+.ue-list .alt{color:#7E2330}.ue-list .neu{font-weight:600;color:var(--g900)}
+.ue-list li.leer span{min-height:44px;border-bottom:1px dashed #CFC5B2}
+@media(min-width:640px){.ue-list li{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:24px}}
+.tisch{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:0;border-top:1px solid var(--line)}
+.tisch li{padding:14px 0 14px 16px;border-bottom:1px solid var(--line);font-weight:600;color:var(--g900);position:relative}
+.tisch li:before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:3px;border-radius:3px;background:var(--gold)}
+.auszug{margin-top:32px}.auszug p{font-size:16px}.auszug .btns{margin-top:8px}
+.printonly{display:none}
+
+/* Info-Karten */
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;max-width:1000px;margin:72px auto 0}
+@media(min-width:820px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card.st{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:20px;align-items:start}
+.card.st img{border-radius:4px 10px 10px 4px;box-shadow:0 16px 26px -14px rgba(0,0,0,.7);transform:rotate(3deg);margin-top:8px}
+.cards .card ol{padding-left:1.25em;margin:.4em 0 0}.cards .card li{margin:.4em 0}
+.card .lz{margin-top:20px}
+
+/* Workbooks */
+.hefte{max-width:1000px;margin:72px auto 0}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.heft{display:flex;flex-direction:column;gap:8px;padding:24px}
+.heft h3{margin:0;font-size:19px}.heft .pr{font-size:14px;color:var(--mut)}.heft .pr span{display:inline-block;margin-left:6px;padding:2px 9px;border-radius:99px;background:var(--tint);border:1px solid var(--line);color:var(--gold-d);font-weight:600;font-size:12.5px}
+.heft p{margin:0;font-size:15.5px;color:#3C433E;flex:1}.heft .btn{margin-top:10px;align-self:flex-start}
+.ehrlich{margin-top:20px;font-size:15.5px}
+
+.closing{text-align:center;margin:72px auto 0;max-width:600px;font:600 clamp(21px,2.6vw,26px)/1.4 "Inter Tight",Inter,sans-serif;color:var(--g800);text-wrap:balance}
+.closing:before{content:"";display:block;width:48px;height:2px;margin:0 auto 20px;background:var(--gold);border-radius:2px}
+.wichtig{max-width:720px;margin:32px auto 0;font-size:15px}
+footer{max-width:720px;margin:40px auto 0;padding:24px 20px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mut);text-align:center;line-height:1.7}
+footer a{display:inline-block;padding:6px 2px}
+
 /* Dialog */
-dialog{border:0;padding:0;max-width:min(94vw,920px);width:100%;border-radius:14px;max-height:92vh;max-height:88dvh;overscroll-behavior:contain}dialog::backdrop{background:rgba(0,0,0,.62)}
-dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
-.m{display:grid;grid-template-columns:minmax(0,340px) 1fr}.m img{width:100%;height:100%;object-fit:cover}.mt{padding:28px}
-.x{position:sticky;float:right;margin:10px 10px -54px 0;right:10px;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(24,24,26,.7);color:#fff;font-size:22px;cursor:pointer;z-index:2}
-.rv{opacity:0;transform:translateY(14px)}.rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
-@media(max-width:760px){.today{grid-template-columns:1fr;margin-top:-20px}.today .pic img{max-height:46vh;object-position:center 30%}.cards{grid-template-columns:1fr}
- .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.d .n{font-size:24px;left:7px;top:3px}.d.zu small{display:none}.d.zu:after{width:12px;height:12px;right:7px;top:9px}.d .neu{font-size:9.5px;padding:1px 6px;right:5px;bottom:5px}.d .ok{width:18px;height:18px;font-size:11px;right:5px;bottom:5px}
- .hero{padding:26px 0 40px}.hero .mk{width:200px;right:-60px;top:auto;bottom:-40px;opacity:.07}.m{grid-template-columns:1fr}.m img{max-height:52vh}.mt{padding:22px}.card.st{grid-template-columns:minmax(0,1fr) 84px}}
-/* v6: Wert-Satz, Foto-Türchen, Türflügel, Schnee */
-.wert{position:relative;margin:0 0 16px;padding:16px 18px 16px 52px;border-radius:14px;background:linear-gradient(135deg,#FFF6EC,#F7E6D6);border:1px solid #EBCFB4;font:600 17px/1.45 "Inter Tight",Inter,sans-serif;color:#5a3524}
-.wert:before{content:"";position:absolute;left:16px;top:17px;width:24px;height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 5 6.4 5c2.1 0 3.6 1.2 4.6 2.6C12 6.2 13.5 5 15.6 5 19 5 21.1 8.4 19.6 11.8 17.5 16.4 12 21 12 21z' fill='%23A0674B'/%3E%3C/svg%3E") center/contain no-repeat}
-.wert small{display:block;font:600 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--a);margin-bottom:4px}
-.d.zu{background:#2a2a2d center/cover no-repeat}.d.zu:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,24,26,.15),rgba(24,24,26,.55));z-index:0}
-.d.zu .n,.d.zu small{z-index:1}.d.zu small{left:50%;right:auto;translate:-50% 0;white-space:nowrap;background:rgba(24,24,26,.72);color:#F2E6DA;padding:2px 9px;border-radius:99px}.d.zu .n{color:#fff;opacity:1}
-.d.zu .rib{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent calc(50% - 3px),rgba(242,201,160,.55) calc(50% - 3px),rgba(242,201,160,.55) calc(50% + 3px),transparent calc(50% + 3px)),linear-gradient(0deg,transparent calc(50% - 3px),rgba(242,201,160,.55) calc(50% - 3px),rgba(242,201,160,.55) calc(50% + 3px),transparent calc(50% + 3px))}
+dialog{border:0;padding:0;width:min(calc(100vw - 32px),960px);max-width:none;border-radius:var(--r);max-height:92vh;max-height:92dvh;background:var(--paper);color:var(--ink);overscroll-behavior:contain;box-shadow:0 30px 80px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(8,20,13,.66)}
+dialog[open]{animation:pop .35s cubic-bezier(.2,.8,.2,1)}@keyframes pop{from{transform:translateY(24px)}to{transform:none}}
+.m{display:grid;gap:28px;padding:24px 20px 32px}
+.m .frame img{height:min(50vh,440px)}
+.x{position:sticky;float:right;top:12px;margin:12px 12px -56px 0;z-index:6;width:44px;height:44px;border-radius:50%;border:1px solid rgba(238,217,162,.4);background:rgba(12,33,22,.85);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+@media(min-width:820px){.m{grid-template-columns:300px minmax(0,1fr);gap:40px;padding:36px}.m .pic{position:sticky;top:36px;align-self:start}.m .frame{width:100%}.m .frame img{width:100%;height:auto}}
+@media(max-width:640px){dialog{width:100%;margin:auto 0 0;border-radius:var(--r) var(--r) 0 0;max-height:94dvh}}
+
+/* Türflügel & Funken */
 .wings{position:absolute;inset:0;display:flex;z-index:3;perspective:1200px;pointer-events:none}
-.wings i{flex:1;background:#2a2a2d center/cover no-repeat;transition:transform 1.25s cubic-bezier(.6,.05,.2,1);box-shadow:inset 0 0 0 1px rgba(242,201,160,.35)}
-.wings i:first-child{transform-origin:left center;background-position:left center;border-right:2px solid rgba(242,201,160,.6)}.wings i:last-child{transform-origin:right center;background-position:right center}
+.wings i{flex:1;background:var(--g800) center/cover no-repeat;transition:transform 1.25s cubic-bezier(.6,.05,.2,1);box-shadow:inset 0 0 0 1px rgba(201,162,74,.4)}
+.wings i:first-child{transform-origin:left center;background-position:left center;border-right:2px solid rgba(201,162,74,.7)}.wings i:last-child{transform-origin:right center;background-position:right center}
 .wings.auf i:first-child{transform:rotateY(-105deg)}.wings.auf i:last-child{transform:rotateY(105deg)}
 .wings b{position:absolute;left:50%;top:50%;translate:-50% -50%;font:700 64px "Inter Tight",sans-serif;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.5);transition:opacity .4s}.wings.auf b{opacity:0}
-.spark{position:absolute;width:6px;height:6px;border-radius:50%;background:#F2C9A0;box-shadow:0 0 10px 2px rgba(242,201,160,.9);pointer-events:none;z-index:4;animation:sp 1.4s ease-out forwards}
+.spark{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--gold-l);box-shadow:0 0 10px 2px rgba(238,217,162,.9);pointer-events:none;z-index:4;animation:sp 1.4s ease-out forwards}
 @keyframes sp{from{opacity:1;transform:translate(0,0) scale(1)}to{opacity:0;transform:translate(var(--x),var(--y)) scale(.3)}}
-#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.bar i{background:linear-gradient(90deg,var(--a),var(--sand),var(--a));background-size:200% 100%;animation:sh 3s linear infinite}@keyframes sh{to{background-position:-200% 0}}
-.today{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-.closing{text-align:center;margin:8px auto 0;max-width:640px;font:600 clamp(19px,2.4vw,24px)/1.4 "Inter Tight",Inter,sans-serif;color:#5a3524}
-@media(max-width:760px){.wert{font-size:16px;padding:14px 14px 14px 46px}.wert:before{left:13px;top:15px;width:22px;height:22px}.wings b{font-size:48px}}
-/* v7: Spruch-Bühne mit Foto, Motivation, passendes Workbook */
-.buehne{position:relative;isolation:isolate;margin:10px 0 16px;padding:clamp(20px,3vw,30px);border-radius:16px;background:#2a2a2d center/cover no-repeat;color:#fff;overflow:hidden;box-shadow:0 18px 34px -24px rgba(0,0,0,.7)}
-.buehne:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(24,24,26,.35),rgba(24,24,26,.72) 70%);backdrop-filter:blur(2px)}
-.buehne .q{margin:0 0 14px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45)}
-.mot{margin:0;font:500 16.5px/1.5 Inter,sans-serif;color:#F7EDE3;border-top:1px solid rgba(242,201,160,.45);padding-top:12px}
-.mot span{display:block;font:600 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);margin-bottom:4px}
-.pass{margin-top:22px;padding:20px;border-radius:14px;background:#F4F2EF;border:1px solid var(--line)}.pass h3{margin:4px 0 6px;font:700 19px "Inter Tight",Inter,sans-serif}.pass p{margin:0 0 8px;font-size:15px}.pass .anders{font-size:14px;color:var(--mut)}.pass .btns{margin-top:10px}
-.today .tx>.tag+.buehne{margin-top:10px}
-@media(max-width:760px){.mot{font-size:15.5px}.pass{padding:16px}}
-@media(min-width:761px){.today .pic{background:#2a2a2d center/cover no-repeat}.today .pic img{height:auto;max-height:none;position:sticky;top:0}}
+.today{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{transform:translateY(18px)}to{transform:none}}
+.rv{opacity:0;transform:translateY(12px)}.rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+
+@media(max-width:760px){
+ body{font-size:16.5px}
+ .w{padding:0 16px}
+ .hero{padding-top:8px}.hero .sub{font-size:16.5px;margin-bottom:20px}
+ h1{font-size:32px}
+ .bekommst{font-size:15px;gap:6px;margin-bottom:20px}.bekommst li:before{top:2px}
+ .nk-teaser{padding:12px 14px;margin-bottom:20px}.nk-teaser b{font-size:16px}.nk-teaser span{font-size:14.5px}
+ header{padding-bottom:72px}
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+ .d .n{font-size:22px;left:7px;top:3px}.d.zu small{display:none}
+ .d .neu{font-size:9.5px;padding:3px 6px;right:5px;bottom:5px}.d .ok{width:18px;height:18px;font-size:10px;right:5px;bottom:5px}
+ .card.st{grid-template-columns:minmax(0,1fr) 76px}
+ .wings b{font-size:48px}
+ .sec,.cards,.hefte{margin-top:56px}
+}
+@media(max-width:430px){.navx.gi{display:none}}
+@media(min-width:761px){body{padding-bottom:80px}.topbar{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}#snow,.wings{display:none}}
+@media print{
+ @page{size:A4;margin:11mm 13mm}
+ body{background:#fff;font-size:9.6pt;line-height:1.35;color:#000;padding:0}
+ header,footer,dialog,.skip,.noprint,.topbar{display:none!important}
+ main{margin:0}
+ main>*:not(#nikolaus){display:none!important}
+ .w{max-width:none;padding:0}
+ .niko{display:block!important;margin:0;padding:0;border:0;box-shadow:none;max-width:none;background:#fff}
+ .niko h2{font-size:17pt;margin:2pt 0 4pt}.niko h3{font-size:11.5pt;margin:8pt 0 3pt}.niko-lead,.niko p{margin:0 0 5pt;font-size:9.6pt}
+ .ue-list{gap:0;border:1px solid #bbb}.ue-list li{grid-template-columns:42% 58%;gap:10pt;padding:4pt 7pt;border:0;border-bottom:1px solid #ccc;border-radius:0;background:none;break-inside:avoid}
+ .ue-list small{display:none}.ue-list li.leer span{min-height:16pt;border:0}
+ .tisch{gap:2pt;margin:3pt 0;border:0}.tisch li{padding:3pt 7pt;border:0;border-left:3px solid #1E4A31;font-weight:600}.tisch li:before{display:none}.tisch small{display:inline;margin-right:6pt;font-size:7pt}
+ .printonly{display:block;margin-top:7pt;font-size:8pt;color:#444}
+}
 </style></head><body>
 <a class="skip" href="#heute">Zum heutigen Türchen</a>
-<header><canvas id="snow" aria-hidden="true"></canvas><div class="w" style="position:relative"><div class="nav"><a href="../" class="lg"><img src="../img/logo-160.png" width="48" height="50" alt="AufwärtsBlick Logo"><span>Aufwärts<b style="color:var(--sand)">Blick</b></span></a><a href="../#workbooks">Workbooks</a></div>
-<div class="hero"><img class="mk" src="../img/logo-520.png" alt="" aria-hidden="true"><div class="tag" style="color:var(--sand)">Kostenlos · 5.–24. Dezember · ohne Anmeldung</div><h1>Der AufwärtsBlick-Adventskalender</h1>
-<p>20 Türchen bis Heiligabend. Jeden Tag ein Satz, der dich stärkt, und ein kleiner Impuls für ein paar Minuten. Jedes Türchen ist auch dein Handy-Hintergrund.</p>
+<div class="topbar noprint" id="topbar" aria-hidden="true"><div class="w"><a class="tb-n" href="../?start=1" tabindex="-1"><img src="../img/logo-160.png" width="28" height="29" alt="AufwärtsBlick"><span>AufwärtsBlick</span></a><div class="tb-a" id="tbA"></div></div></div>
+<header><canvas id="snow" aria-hidden="true"></canvas><div class="w" style="position:relative">
+<div class="nav"><a href="../?start=1" class="lg" aria-label="AufwärtsBlick Startseite"><img src="../img/logo-160.png" width="48" height="50" alt="AufwärtsBlick Logo"><span>Aufwärts<b>Blick</b></span></a><nav class="navl" aria-label="Seitennavigation"><a href="../#geschenk" class="navx gi">🎁 Geschenkideen</a><a href="../?start=1" class="navx">← Startseite</a></nav></div>
+<div class="hero"><img class="mk" src="../img/logo-160.png" alt="" aria-hidden="true">
+<span class="eyebrow">Kostenlos · 5.–24. Dezember · ohne Anmeldung</span>
+<h1>Der AufwärtsBlick-Adventskalender</h1>
+<p class="sub">20 Türchen bis Heiligabend: jeden Tag ein Satz, der dich stärkt, ein kleiner Impuls und eine Mini-Übung aus unseren Workbooks. Jedes Türchen ist auch dein Handy-Hintergrund.</p>
+<div id="nkTeaser"></div>
+<h2 class="eyebrow" style="font-size:12px">Was du bekommst</h2>
+<ul class="bekommst"><li><b>20 Türchen</b> (5.–24.12.): Satz, Impuls und <b>Mini-Übung</b> (3–5 Min.)</li><li><b>Nikolaus-Geschenk:</b> 12 Kritiker-Sätze und was du antworten kannst – komplett aus „Leiser Kritiker“</li><li><b>Bonus:</b> 5 Sätze für schwierige Gespräche am Esstisch</li><li>Ohne Anmeldung, ohne Cookies, ohne Tracking</li></ul>
 <div class="prog" id="prog"></div></div></div></header>
 <main class="w">
-<section id="heute" class="today" aria-live="polite"></section>
+<section id="heute" class="today card" aria-live="polite"></section>
 
-<section class="sec" aria-labelledby="h-alle"><h2 id="h-alle">Alle Türchen</h2><p>Verpasst? Kein Problem – alle geöffneten Türchen bleiben offen. Tippe auf ein Türchen, um es anzusehen.</p><div class="grid" id="g"></div></section>
+<section id="nikolaus" class="niko card" aria-labelledby="h-niko" hidden>
+ <span class="eyebrow">🎅 Nikolaus-Geschenk · komplett und gratis</span>
+ <h2 id="h-niko">12 Kritiker-Sätze – und was du antworten kannst</h2>
+ <p class="niko-lead">Die vollständige <b>Übersetzungshilfe</b> aus unserem Workbook „Leiser Kritiker“. Wenn dir in einem lauten Moment keine Antwort einfällt, leih dir eine von hier. Streich durch, was nicht passt, und schreib in die leeren Zeilen deine eigenen Übersetzungen.</p>
+ <ol class="ue-list">
+  <li><span class="alt"><small>Alter Satz</small>„Du bist so dumm.“</span><span class="neu"><small>Neue Antwort</small>„Ich habe einen Fehler gemacht. Das passiert Menschen – und ich kann daraus lernen.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Das schaffst du nie.“</span><span class="neu"><small>Neue Antwort</small>„Ich weiß noch nicht, ob es klappt. Ich kann mit einem kleinen Schritt anfangen.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Alle anderen kriegen das besser hin.“</span><span class="neu"><small>Neue Antwort</small>„Ich sehe bei anderen nur das Außen. Mein Weg hat sein eigenes Tempo.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Stell dich nicht so an.“</span><span class="neu"><small>Neue Antwort</small>„Es ist okay, dass mich das berührt. Meine Gefühle haben einen Grund.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Du musst perfekt sein.“</span><span class="neu"><small>Neue Antwort</small>„Gut genug ist gut genug. Ich darf lernen.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Mach dich nicht so wichtig.“</span><span class="neu"><small>Neue Antwort</small>„Meine Bedürfnisse zählen genauso wie die der anderen.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Das war wieder peinlich.“</span><span class="neu"><small>Neue Antwort</small>„Das war unangenehm. Die anderen denken vermutlich viel weniger daran als ich.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Du bist zu viel.“</span><span class="neu"><small>Neue Antwort</small>„Ich darf Raum einnehmen. Die richtigen Menschen halten das aus.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Du hast das nicht verdient.“</span><span class="neu"><small>Neue Antwort</small>„Freundlichkeit muss ich mir nicht verdienen.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Wer sich ausruht, ist faul.“</span><span class="neu"><small>Neue Antwort</small>„Pausen gehören zur Leistung – sie sind nicht ihr Gegenteil.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Wenn du Nein sagst, mag dich keiner mehr.“</span><span class="neu"><small>Neue Antwort</small>„Ein Nein zeigt, wo ich stehe. Wer mich mag, kann damit umgehen.“</span></li>
+  <li><span class="alt"><small>Alter Satz</small>„Das hättest du wissen müssen.“</span><span class="neu"><small>Neue Antwort</small>„Damals wusste ich, was ich wusste. Heute weiß ich mehr.“</span></li>
+  <li class="leer" aria-label="Leere Zeile für deinen eigenen Kritiker-Satz und deine Antwort"><span class="alt"><small>Dein Kritiker-Satz</small></span><span class="neu"><small>Deine Antwort</small></span></li>
+  <li class="leer" aria-label="Leere Zeile für deinen eigenen Kritiker-Satz und deine Antwort"><span class="alt"><small>Dein Kritiker-Satz</small></span><span class="neu"><small>Deine Antwort</small></span></li>
+ </ol>
+ <p class="tip" style="margin-top:20px"><b>Tipp aus dem Heft:</b> Jeden Morgen einen Satz aus der Übersetzungshilfe lesen.</p>
+ <div class="btns noprint"><button class="btn" type="button" id="druck">Drucken (1 Seite A4)</button><button class="btn o" type="button" data-share="niko">Teilen</button></div>
+ <p class="hint noprint" id="druckHinweis">Drucken klappt im Instagram-Browser oft nicht. Dann oben rechts auf ••• → „Im externen Browser öffnen“ – oder einfach einen Screenshot machen.</p>
+
+ <h3>Bonus für die Feiertage: 5 Sätze für den Esstisch</h3>
+ <p>Du musst dich nicht rechtfertigen. Ein kurzer, freundlicher Satz reicht. Markiere zwei Sätze, die nach dir klingen, und übe sie vorher laut.</p>
+ <ul class="tisch">
+  <li><small>Fragen nach Beziehung, Kindern, Job</small>„Wenn es etwas zu erzählen gibt, erfährst du es als Erste/r.“</li>
+  <li><small>Kommentare zu Essen, Körper, Aussehen</small>„Über meinen Körper möchte ich heute nicht reden.“</li>
+  <li><small>Streit über Politik und Weltgeschehen</small>„Wir sehen das unterschiedlich, und das ist okay. Heute lasse ich das Thema aus.“</li>
+  <li><small>Alte Rollen und Vorwürfe</small>„Bitte sprich nicht so mit mir.“</li>
+  <li><small>Zeit, Geld und Erwartungen</small>„Dieses Jahr schenken wir uns nur Kleinigkeiten – mein Budget ist begrenzt.“</li>
+ </ul>
+ <p class="printonly">Aus den Heften „Leiser Kritiker“ (Übersetzungshilfe, S. 21) und „Feiertags-Survival-Kit“ (5 von 15 Sätzen, S. 8) · © AufwärtsBlick 2026 · Nur zur persönlichen Nutzung · aufwaertsblick.netlify.app/kalender · Selbstcoaching ersetzt keine Therapie. TelefonSeelsorge 0800 111 0 111 (kostenlos, rund um die Uhr) · Notruf 112</p>
+
+ <div class="auszug panel noprint">
+  <span class="eyebrow">Woher das kommt</span>
+  <p>Das ist ein Auszug aus dem Workbook <b>„Leiser Kritiker“</b> (Seite 21 von 26, 12 €). Im ganzen Heft: 14 Tage in vier Etappen – Erkennen, Verstehen, Antworten, Neu sprechen – mit 10–15 Minuten am Tag und Platz zum Schreiben.</p>
+  <details class="more" style="margin:0 0 14px;background:var(--paper)"><summary>Mehr dazu</summary><div class="more-b">
+   <p>Im Heft außerdem: eine Skala für deinen Start und deinen Vergleich nach 14 Tagen, das Kritiker-Tagebuch, die Selbstmitgefühls-Pause, eine Notfallkarte zum Ausschneiden und ein 4-Wochen-Plan zum Dranbleiben. Methoden mit Quellen (u. a. Kristin Neff, Aaron T. Beck).</p>
+   <p>Die Esstisch-Sätze sind 5 von 15 aus dem <b>„Feiertags-Survival-Kit“</b> (15 Seiten, 9 €). Im ganzen Kit: Erwartungs-Check, „Ich bleibe bis …“-Planer, Energie-Budget, Absprache mit deiner Begleitung, Ausstieg in 4 Schritten, Notfallkarte fürs Handy und Seiten für Feiertage allein oder mit Trauer.</p>
+  </div></details>
+  <p class="vk-zu"><b>Ehrlich gesagt:</b> Kaufen kannst du beides noch nicht – wir warten auf die Freigabe durch unseren Zahlungsanbieter. Sobald es so weit ist, sagen wir es zuerst auf <a href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">Instagram @aufwaertsblick</a>. Hineinblättern kannst du schon.</p>
+  <div class="btns"><a class="btn sm" href="../#produkt-leiser-kritiker">In „Leiser Kritiker“ blättern</a><a class="btn o sm" href="../#produkt-feiertage">Ins Feiertags-Kit blättern</a></div>
+ </div>
+</section>
+
+<section class="sec" aria-labelledby="h-alle"><div class="shead"><span class="eyebrow">Dein Kalender</span><h2 id="h-alle">Alle Türchen</h2><p>Verpasst? Kein Problem – alle geöffneten Türchen bleiben offen. Tippe auf ein Türchen, um es anzusehen.</p></div><div class="grid" id="g"></div></section>
 
 <div class="cards">
- <div class="card st"><div><div class="tag" style="color:#fff;opacity:.85">Gratis-PDF</div><h2 style="font-size:24px">Lust auf mehr?</h2><p style="margin:0 0 4px">Das Starter-Set: 7 Tage, 7 Impulse für einen freundlicheren Blick auf dich selbst. 12 Seiten, ohne Anmeldung.</p>
-  <a class="btn l" href="https://drive.google.com/file/d/1f7dMvFywvlHdF_bROuMJz_DEpDM7k7uR/view" target="_blank" rel="noopener">Starter-Set öffnen</a></div><img src="../img/starter-1.jpg" width="120" height="170" alt="Cover Starter-Set" loading="lazy"></div>
- <div class="card"><h2 style="font-size:24px">So funktioniert's</h2><ol><li>Jeden Tag um 0 Uhr öffnet sich ein neues Türchen.</li><li>Lies den Satz und mach den kleinen Impuls.</li><li>Speichere das Bild als Hintergrund, wenn du magst.</li><li>Täglich gegen 18:30 Uhr gibt es das Türchen als Reel auf <a href="https://www.instagram.com/aufwaertsblick/">Instagram @aufwaertsblick</a>.</li></ol>
-  <div class="btns"><a class="btn o" href="erinnerung.ics"="AufwaertsBlick_Adventskalender.ics">📅 Tägliche Erinnerung in den Kalender</a></div></div>
+ <div class="card dark st"><div><span class="eyebrow">Weihnachten ohne Erschöpfung</span><h2 style="font-size:24px">Gut durch die Feiertage</h2><p style="margin:0">Planer, Sätze für den Esstisch und eine Notfallkarte fürs Handy: Das Feiertags-Survival-Kit hilft dir, bei dir zu bleiben. Und wenn du jemandem etwas Sinnvolles schenken möchtest: Auf der Startseite findest du Geschenkideen.</p>
+  <div class="btns"><a class="btn l" href="../#weihnachten">Feiertage &amp; Geschenkideen</a></div></div><img src="../img/feiertage-1.jpg" width="120" height="170" alt="Cover Feiertags-Survival-Kit" loading="lazy"></div>
+ <div class="card"><span class="eyebrow">Jeden Tag ein Türchen</span><h2 style="font-size:24px">So funktioniert's</h2><ol><li>Jeden Tag um 0 Uhr öffnet sich ein neues Türchen.</li><li>Lies den Satz und mach den kleinen Impuls – und wenn du 3–5 Minuten hast, die Mini-Übung aus dem Workbook.</li><li>Speichere das Bild als Hintergrund, wenn du magst.</li><li>Täglich gegen 18:30 Uhr gibt es das Türchen als Reel auf <a href="https://www.instagram.com/aufwaertsblick/">Instagram @aufwaertsblick</a>.</li></ol>
+  <div class="btns"><a class="btn o sm" href="erinnerung.ics" download="AufwaertsBlick_Adventskalender.ics">📅 Tägliche Erinnerung in den Kalender</a></div>
+  <p class="panel lz" style="font-size:15px;margin-bottom:0"><b>Ohne Instagram?</b> Speichere diese Seite einfach als Lesezeichen oder leg sie auf deinen Startbildschirm (im Browser über „Teilen“ → „Zum Home-Bildschirm“). Dann bist du jeden Tag mit einem Tipp beim neuen Türchen.</p></div>
 </div>
+<section class="hefte" aria-labelledby="h-hefte"><div class="shead col" style="margin-left:0"><span class="eyebrow">Bald erhältlich</span><h2 id="h-hefte">Die Workbooks hinter dem Kalender</h2>
+ <p>Die Mini-Übungen stammen aus diesen Heften. Wenn dir eine gutgetan hat: Im Heft geht es Tag für Tag weiter – mit Platz zum Schreiben. Kein Wundermittel, aber dranbleiben wird leichter.</p></div>
+ <div class="hgrid">
+  <div class="heft card"><h3>Leiser Kritiker</h3><div class="pr">12 €<span>bald erhältlich</span></div><p>14 Tage, 26 Seiten. Den inneren Kritiker erkennen, verstehen und ihm antworten. Mit Übersetzungshilfe, Selbstmitgefühls-Pause, Notfallkarte und Kritiker-Tagebuch.</p><a class="btn o sm" href="../#produkt-leiser-kritiker">Ins Heft blättern</a></div>
+  <div class="heft card"><h3>Grenzen ohne Schuld</h3><div class="pr">12 €<span>bald erhältlich</span></div><p>10 Tage, 21 Seiten. Nein sagen lernen – freundlich, klar und ohne schlechtes Gewissen. Mit 20 Sätzen für ein freundliches Nein, Antworten auf Gegenwind und Gesprächsplan.</p><a class="btn o sm" href="../#produkt-grenzen">Ins Heft blättern</a></div>
+  <div class="heft card"><h3>Feiertags-Survival-Kit</h3><div class="pr">9 €<span>bald erhältlich</span></div><p>15 Seiten. Vorher planen, währenddessen bei dir bleiben, danach freundlich zurückschauen. Mit 15 Sätzen für den Esstisch und Notfallkarte fürs Handy.</p><a class="btn o sm" href="../#produkt-feiertage">Ins Heft blättern</a></div>
+  <div class="heft card"><h3>Selbstwert-Paket</h3><div class="pr">19 €<span>bald erhältlich</span></div><p>Leiser Kritiker + Grenzen ohne Schuld + Bonus: Gewohnheits-Tracker 2027.</p><a class="btn o sm" href="../#produkt-paket">Ins Paket blättern</a></div>
+ </div>
+ <p class="ehrlich panel col vk-zu" style="margin-left:0"><b>Ehrlich gesagt:</b> Kaufen kannst du die Hefte noch nicht – wir warten auf die Freigabe durch unseren Zahlungsanbieter Digistore24. Sobald es so weit ist, sagen wir es zuerst auf <a href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">Instagram @aufwaertsblick</a>. Bis dahin: reinblättern und hier jeden Tag ein Türchen mit Mini-Übung öffnen.</p>
+</section>
 <p class="closing">Du bist mehr wert, als dein innerer Kritiker dir erzählt. 💛</p>
-<div class="k" style="margin:28px 0 40px"><b>Wichtig:</b> Die Impulse sind Selbstcoaching und ersetzen keine Therapie. Wenn es dir sehr schlecht geht: TelefonSeelsorge 0800 111 0 111 oder 0800 111 0 222 (kostenlos, rund um die Uhr), 142 (AT), 143 (CH), Notruf 112.</div>
+<div class="k wichtig"><b>Wichtig:</b> Die Impulse sind Selbstcoaching und ersetzen keine Therapie. Wenn es dir sehr schlecht geht: TelefonSeelsorge 0800 111 0 111 oder 0800 111 0 222 (kostenlos, rund um die Uhr), 142 (AT), 143 (CH), Notruf 112.</div>
 </main>
-<dialog id="dl" aria-labelledby="dq"><button class="x" id="dx" aria-label="Schließen">×</button><div class="m"><img id="di" alt=""><div class="mt" id="dm"></div></div></dialog>
-<footer class="w">© AufwärtsBlick 2026 · <a href="../#impressum">Impressum</a> · <a href="../#datenschutz">Datenschutz</a> · Fotos: Pexels (Pexels-Lizenz) · Sätze aus „Trotz allem – aufwärts“ und von AufwärtsBlick</footer>
+<dialog id="dl" aria-labelledby="dq"><button class="x" id="dx" aria-label="Schließen">×</button><div class="m"><div class="pic"><div class="frame"><img id="di" alt="" width="1080" height="1920"></div><div class="pic-actions" id="da"></div></div><div class="mt" id="dm"></div></div></dialog>
+<footer>© AufwärtsBlick 2026 · <a href="../?start=1">Startseite</a> · <a href="../#impressum">Impressum</a> · <a href="../#datenschutz">Datenschutz</a> · <a href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">Instagram</a><br>Fotos: Pexels (Pexels-Lizenz) · Sätze aus „Trotz allem – aufwärts“ und von AufwärtsBlick</footer>
 <script>
 {
 const T=[{"tag": 5, "satz": "Der Schritt darf klein sein. Entscheidend ist nur, dass du ihn gehst.", "impuls": "Schreib einen kleinen Schritt auf, den du heute für dich gehst – nicht für andere. Abends: Haken dran.", "quelle": "buch", "krise": false}, {"tag": 6, "satz": "Ich bin nicht allein. Und du bist es auch nicht.", "impuls": "Schick heute einer Person eine Nachricht: „Hab an dich gedacht.“ Mehr nicht.", "quelle": "buch", "krise": false}, {"tag": 7, "satz": "Du musst nicht mutig sein, um anzufangen. Mut entsteht beim Gehen.", "impuls": "Was schiebst du seit Wochen auf? Mach heute nur die ersten 5 Minuten davon.", "quelle": "buch", "krise": false}, {"tag": 8, "satz": "Du brauchst keinen Plan für den ganzen Weg. Du brauchst nur die Entscheidung für den nächsten Schritt.", "impuls": "Frag dich heute dreimal: „Was ist mein nächster Schritt – nur der nächste?“", "quelle": "buch", "krise": false}, {"tag": 9, "satz": "Ich bin auf dem Weg. Auch wenn ich falle, wachse ich weiter.", "impuls": "Notiere eine Sache, die dieses Jahr schiefging – und was du daraus gelernt hast.", "quelle": "buch", "krise": false}, {"tag": 10, "satz": "Du darfst dir selbst so freundlich begegnen wie deinem liebsten Menschen.", "impuls": "Was würdest du einer Freundin sagen, der es geht wie dir? Sag es dir heute selbst – laut.", "quelle": "ab", "krise": false}, {"tag": 11, "satz": "Er will verhindern, dass du verletzt wirst. Und opfert dafür dein Selbstwertgefühl.", "impuls": "Wenn heute die strenge Stimme kommt, sag innerlich: „Ah, da bist du wieder.“ Nur benennen.", "quelle": "buch", "krise": false}, {"tag": 12, "satz": "Das, was du unterdrückst, bleibt immer laut. Das, was du fühlst, wird leiser.", "impuls": "Nimm dir 60 Sekunden: Hand aufs Herz, ein Wort für das, was du gerade fühlst.", "quelle": "buch", "krise": false}, {"tag": 13, "satz": "Ein Fehler ist ein Ereignis. Kein Urteil über dich.", "impuls": "Schreib einen Satz, mit dem du dich heute für etwas Kleines kritisiert hast – und formuliere ihn fair um.", "quelle": "ab", "krise": false}, {"tag": 14, "satz": "Ich höre dich. Du darfst mitkommen. Aber du fährst nicht.", "impuls": "Sag den Satz heute einmal zu deiner Angst oder deinem Kritiker. Dann geh trotzdem los.", "quelle": "buch", "krise": false}, {"tag": 15, "satz": "Du musst dir Ruhe nicht verdienen.", "impuls": "Plane heute 10 Minuten Pause ein – ohne Handy und ohne Begründung.", "quelle": "ab", "krise": false}, {"tag": 16, "satz": "Du wirst nie dazugehören, wenn du dich selbst verlässt.", "impuls": "Wo hast du dich diese Woche verbogen, um zu gefallen? Nur bemerken – nicht verurteilen.", "quelle": "buch", "krise": false}, {"tag": 17, "satz": "Jedes Nein zu anderen ist ein Ja zu dir selbst.", "impuls": "Übe heute ein kleines Nein – beim Kuchen, beim Gefallen, bei der Extra-Aufgabe.", "quelle": "buch", "krise": false}, {"tag": 18, "satz": "Ich nehme mir kurz Zeit zum Nachdenken.", "impuls": "Antworte heute auf eine Bitte nicht sofort. Dieser Satz verschafft dir Luft.", "quelle": "buch", "krise": false}, {"tag": 19, "satz": "Ich bleibe bis 20 Uhr, dann fahre ich.", "impuls": "Leg für ein Feiertagstreffen jetzt schon fest, wie lange du bleibst. Sag es vorher an.", "quelle": "buch", "krise": false}, {"tag": 20, "satz": "Ich verstehe, dass du enttäuscht bist. Meine Antwort bleibt Nein.", "impuls": "Enttäuschung anderer ist kein Notfall. Atme dreimal tief, wenn das schlechte Gewissen kommt.", "quelle": "buch", "krise": false}, {"tag": 21, "satz": "Darüber möchte ich heute nicht sprechen.", "impuls": "Überleg dir ein Thema, das du an den Feiertagen nicht diskutieren willst – und deinen Satz dafür.", "quelle": "buch", "krise": false}, {"tag": 22, "satz": "Rausgehen ist keine Schwäche. Es ist die erwachsene Version von „bis zehn zählen“.", "impuls": "Such dir heute deinen Rückzugsort für die Feiertage: Bad, Balkon, Spaziergang.", "quelle": "ab", "krise": true}, {"tag": 23, "satz": "Allein zu sein ist kein persönliches Versagen.", "impuls": "Plane für die Feiertage einen kleinen festen Moment nur für dich: Lieblingsessen, Film, Spaziergang.", "quelle": "ab", "krise": true}, {"tag": 24, "satz": "Du warst dieses Jahr stärker, als du gedacht hast. Und du darfst trotzdem müde sein.", "impuls": "Schreib drei Dinge auf, die du dieses Jahr geschafft hast – auch die kleinen. Wie auch immer dein Heiligabend aussieht: Er darf genau so sein.", "quelle": "ab", "krise": true}];
@@ -132,12 +333,39 @@ const W={5:"Du bist nicht erst wertvoll, wenn du ankommst. Du bist es schon auf 
 const WB={5:"start",6:"start",7:"start",8:"start",9:"start",10:"leiser-kritiker",11:"leiser-kritiker",12:"leiser-kritiker",13:"leiser-kritiker",14:"leiser-kritiker",15:"grenzen",16:"grenzen",17:"grenzen",18:"grenzen",19:"feiertage",20:"feiertage",21:"feiertage",22:"feiertage",23:"feiertage",24:"paket"};
 const M={5:"Vielleicht fühlt sich dein Schritt heute lächerlich klein an. Er zählt trotzdem – gerade weil du ihn gehst.",6:"Wenn du dich oft allein durchkämpfst: Eine kurze Nachricht reicht, um Verbindung zu spüren – in beide Richtungen.",7:"Du wartest auf den Moment, in dem du dich bereit fühlst? Fünf Minuten genügen, auch mit Herzklopfen.",8:"Wenn dich das große Ganze lähmt, ist das kein Versagen. Schau heute nur bis zum nächsten Schritt.",9:"Was dieses Jahr schiefging, hat dich etwas gekostet. Dass du trotzdem weitergehst, sagt viel über dich.",10:"Mit anderen bist du geduldig. Heute darfst du ausprobieren, wie es sich anfühlt, selbst so behandelt zu werden.",11:"Der Kritiker will dich schützen, nur sein Ton ist hart. Du darfst ihn hören, ohne ihm zu glauben.",12:"Gefühle, die du wegdrückst, kosten Kraft. Ein ehrliches Wort dafür ist schon genug für heute.",13:"Ein Fehler darf ärgern. Er sagt etwas über einen Moment, nicht über den Menschen, der du bist.",14:"Angst und Kritiker gehören zu dir, aber das Steuer bleibt in deiner Hand – auch mit zitternden Fingern.",15:"Wenn Pausen sich bei dir wie Faulheit anfühlen: Das ist eine alte Regel, keine Wahrheit über dich.",16:"Wenn du dich verbogen hast, wolltest du dazugehören. Heute darfst du ein kleines Stück zurück zu dir.",17:"Ein Nein fühlt sich oft erst einmal unbequem an. Das heißt nicht, dass es falsch war.",18:"Du musst nicht sofort Ja sagen, nur weil jemand wartet. Dein Zögern verdient einen Moment Raum.",19:"Wenn du vorher weißt, wann du gehst, fällt das Bleiben oft leichter. Deine Kraft zählt mit.",20:"Die Enttäuschung anderer darfst du aushalten, ohne sie wegzumachen. Du bist trotzdem ein guter Mensch.",21:"Nicht jede Frage am Tisch verdient eine Antwort. Du entscheidest, was du von dir teilst.",22:"Wenn es dir zu viel wird, ist ein kurzer Weg nach draußen kein Drama, sondern Fürsorge für dich.",23:"Wenn die Feiertage still werden, ist das schwer genug. Bitte mach es dir nicht noch zum Vorwurf.",24:"Du hast dieses Jahr mehr getragen, als andere sehen konnten. Heute darfst du einfach ausruhen."};
 const VERKAUF_OFFEN=false;
-const WBT={start:["Starter-Set · gratis","Wenn du nach dem Impuls mehr willst: Das Starter-Set hat 7 kleine Impulse für einen freundlicheren Blick auf dich selbst. Gratis, ohne Anmeldung, 12 Seiten.","https://drive.google.com/file/d/1f7dMvFywvlHdF_bROuMJz_DEpDM7k7uR/view","Starter-Set öffnen"],
+const WBT={start:["Die Workbooks · bald erhältlich","Wenn dir der Impuls gutgetan hat: In unseren Workbooks geht es Tag für Tag weiter – 10–15 Minuten am Tag, mit Platz zum Schreiben und Methoden mit Quellen. Freundlicher mit dir sprechen, klarer Nein sagen, gut durch die Feiertage kommen.","../#workbooks","In die Workbooks blättern"],
 "leiser-kritiker":["Workbook „Leiser Kritiker“ · 12 €","Heute ging es um die strenge Stimme in dir. Im Workbook bleibst du 14 Tage dran: 10–15 Minuten am Tag, mit Platz zum Schreiben, 12 Kritiker-Sätzen samt freundlicher Antwort und einer Notfallkarte. Methoden mit Quellen, z. B. Selbstmitgefühl nach Kristin Neff."],
 grenzen:["Workbook „Grenzen ohne Schuld“ · 12 €","Heute ging es um dein Nein. Das Workbook führt dich in 10 Tagen vom ersten kleinen Nein bis zum schwierigen Gespräch: mit 20 fertigen Sätzen, Antworten auf Gegenwind und einem Gesprächsplan."],
 feiertage:["Feiertags-Survival-Kit · 9 €","Die Feiertage kommen näher. Das Kit hilft beim Planen davor, beim Durchhalten am Tisch und beim freundlichen Rückblick danach: „Ich bleibe bis …“-Planer, 15 Sätze für schwierige Gespräche, Notfallkarte fürs Handy."],
 paket:["Selbstwert-Paket · 19 €","Für das neue Jahr: beide Workbooks und als Bonus der Gewohnheits-Tracker 2027. Freundlicher mit dir sprechen und klarer Nein sagen – in kleinen Schritten."]};
 const WBN={"leiser-kritiker":"Leiser Kritiker","grenzen":"Grenzen ohne Schuld","feiertage":"Feiertags-Survival-Kit","paket":"Selbstwert-Paket"};
+/* Mini-Übungen: Texte wortgetreu aus den Workbooks (Seitenangaben = PDF-Seiten). i = Einleitung, h = Schritte/Fragen, tip = Tipp aus dem Heft */
+const WBK={"leiser-kritiker":["„Leiser Kritiker“","12 €","14 Tage, 26 Seiten – mit Übersetzungshilfe, Notfallkarte und Kritiker-Tagebuch"],grenzen:["„Grenzen ohne Schuld“","12 €","10 Tage, 21 Seiten – mit 20 Sätzen für ein freundliches Nein, Antworten auf Gegenwind und Gesprächsplan"],feiertage:["„Feiertags-Survival-Kit“","9 €","15 Seiten – mit „Ich bleibe bis …“-Planer, 15 Sätzen für den Esstisch und Notfallkarte fürs Handy"]};
+const U={
+5:{t:"Dein Heute-Moment",min:"ca. 3 Min.",wb:"start",q:"unserem AufwärtsBlick-Material",i:"Viele warten mit Veränderung, bis sie „bereit“ sind. Doch Klarheit entsteht oft erst durch einen kleinen Schritt, nicht vorher. Heute geht es nur um diesen einen.",h:["Womit ringe ich gerade?","Womit höre ich heute auf?","Womit beginne ich heute?"],tip:"Schreib den Satz „Mein erster Schritt heute ist …“ zu Ende und häng ihn dorthin, wo du ihn heute noch einmal siehst."},
+6:{t:"Die Selbstmitgefühls-Pause",min:"ca. 3 Min.",wb:"leiser-kritiker",q:"Workbook „Leiser Kritiker“, Werkzeug Selbstmitgefühls-Pause (S. 22)",i:"Eine kurze Übung für Momente, in denen der Kritiker besonders laut ist. Sie folgt den drei Teilen des Selbstmitgefühls, wie die Psychologin Kristin Neff sie beschreibt.",h:["<b>Wahrnehmen:</b> Sag innerlich: „Das ist gerade ein schwerer Moment.“ Oder: „Das tut weh.“ Du benennst, was ist – ohne es größer oder kleiner zu machen.","<b>Verbinden:</b> „Schwere Momente gehören zum Menschsein. Viele kennen genau dieses Gefühl.“ Du bist damit nicht allein.","<b>Freundlich sein:</b> Leg eine Hand auf dein Herz oder deinen Bauch und frag: „Was brauche ich jetzt?“ Sag dir dann einen Satz, wie du ihn einem lieben Menschen sagen würdest."],tip:"Es muss sich nicht sofort gut anfühlen. Manche spüren am Anfang eher Widerstand. Auch das ist in Ordnung – es wird mit der Übung vertrauter."},
+7:{t:"Selbstsabotage enttarnen",min:"ca. 4 Min.",wb:"leiser-kritiker",q:"Workbook „Leiser Kritiker“, Tag 6 (S. 9) – im Heft mit drei Situationen",i:"Manchmal handeln wir nach dem Kritiker, ohne es zu merken: Wir sagen Chancen ab, schieben auf, reden uns klein. Heute machst du sichtbar, wo ein alter Satz noch Entscheidungen trifft.",h:["Situation – alter Satz:","neuer, erlaubender Satz:"],tip:"Wähle einen neuen Satz und handle heute einmal bewusst danach."},
+8:{t:"Deine Grenzen-Landkarte",min:"ca. 4 Min.",wb:"grenzen",q:"Workbook „Grenzen ohne Schuld“, Grenzen-Landkarte (S. 4)",i:"Grenzen gibt es in verschiedenen Bereichen. Oft ist einer gut geschützt und ein anderer weit offen. Bewerte jeden Bereich von 0 (gar nicht geschützt) bis 10 (gut geschützt).",h:["<b>Zeit</b> – Termine, Erreichbarkeit, Feierabend","<b>Energie und Körper</b> – Schlaf, Nähe, Berührung, Pausen","<b>Gefühle</b> – Wie andere mit dir sprechen, Launen anderer","<b>Themen</b> – Worüber du (nicht) reden willst","<b>Geld und Dinge</b> – Leihen, Schenken, Bezahlen","<b>Digital</b> – Nachrichten, Gruppen, Social Media","Der Bereich, mit dem ich anfange – und mein erster kleiner Schritt:"],tip:"Nimm den Bereich mit dem niedrigsten Wert – aber eine kleine Situation darin. Erfolg beim Kleinen macht Mut fürs Große."},
+9:{t:"Rückblick mit Mitgefühl",min:"ca. 5 Min.",wb:"start",q:"unserem AufwärtsBlick-Material",i:"Veränderung verläuft nicht gerade. Es gibt gute Tage und Rückschritte. Fortschritt zeigt sich darin, wie freundlich du mit dir umgehst, wenn es nicht klappt.",h:["Was ist mir diese Woche gelungen – auch Kleines?","Wo war ich streng mit mir?","Was würde ich einer Freundin in dieser Situation sagen?","Was nehme ich mit in die nächste Woche?"],tip:"Lies dir den Satz oben laut vor."},
+10:{t:"Die Freundinnen-Frage",min:"ca. 4 Min.",wb:"leiser-kritiker",q:"Workbook „Leiser Kritiker“, Tag 9 (S. 12)",i:"Mit anderen sind wir geduldig, mit uns gnadenlos. Die Freundinnen-Frage dreht das um: Was würdest du einem Menschen sagen, den du magst, wenn er genau das erlebt hätte?",h:["Ein harter Satz, den ich heute zu mir gesagt habe:","So würde es meine beste Freundin sagen:","Was ändert sich in meinem Körper, wenn ich den neuen Satz lese?"],tip:"Schreib den Freundinnen-Satz auf einen Zettel und trag ihn heute bei dir."},
+11:{t:"Gib ihm einen Namen",min:"ca. 4 Min.",wb:"leiser-kritiker",q:"Workbook „Leiser Kritiker“, Tag 4 (S. 7)",i:"Psychologische Studien zu distanzierten Selbstgesprächen (Kross u. a., 2014) deuten darauf hin: Wer über sich mit etwas Abstand spricht – etwa mit dem eigenen Namen statt mit „ich“ –, bleibt in belastenden Momenten oft ruhiger. Ein Name für den Kritiker schafft genau diesen Abstand.",h:["Mein Kritiker heißt (z. B. „Frau Streng“, „der Antreiber“):","So sieht er aus, wenn ich ihn mir vorstelle:","Sein Lieblingssatz:","Was ich ihm heute einmal sagen möchte:"],tip:"Wenn er sich meldet, sag innerlich: „Ah, Frau Streng ist wieder da.“ Mehr nicht."},
+12:{t:"Die stille Minute",min:"ca. 3 Min.",wb:"start",q:"unserem AufwärtsBlick-Material",timer:60,i:"Gefühle kommen und gehen wie Wellen. Wer sie wegdrückt, hört sie oft lauter. Heute nimmst du dir eine Minute, um einfach nur hinzuschauen, ohne etwas zu verändern.",h:["Stell einen Timer auf 1 Minute. Atme ruhig. Frag dich: Was fühle ich – wirklich?","Wo spüre ich es im Körper?","Was brauche ich jetzt gerade?"],tip:"Nichts muss gelöst werden. Hinschauen ist heute genug."},
+13:{t:"Der Fakten-Check",min:"ca. 5 Min.",wb:"leiser-kritiker",q:"Workbook „Leiser Kritiker“, Tag 10 (S. 13)",i:"Gedanken sind keine Tatsachen. In der kognitiven Verhaltenstherapie (nach Aaron T. Beck) prüft man belastende Gedanken wie ein Detektiv: Was spricht dafür, was dagegen? Du kannst das als einfache Selbstreflexion nutzen.",h:["Kritiker-Gedanke:","Was spricht dafür? (nur Fakten)","Was spricht dagegen?","Was ist die wahrscheinlichste, ausgewogene Sicht?","Wie stark glaube ich dem Gedanken jetzt (0–10)? Vorher: ___ Nachher: ___"],tip:"Der Kritiker übertreibt gern. Fakten bringen ihn auf Normalgröße."},
+14:{t:"Was will er schützen?",min:"ca. 4 Min.",wb:"leiser-kritiker",q:"Workbook „Leiser Kritiker“, Tag 5 (S. 8)",i:"Hinter fast jedem harten Satz steckt eine Schutzabsicht: „Sei perfekt“ schützt vor Kritik, „Mach dich nicht wichtig“ vor Ablehnung. Die Absicht ist verständlich – nur die Methode tut weh.",h:["Kritiker-Satz:","Wovor will er mich damit schützen?","Was braucht dieser Schutz-Anteil eigentlich?","Wie könnte ich mich schützen, ohne mich klein zu machen?"],tip:"Bedank dich heute einmal innerlich bei deinem Kritiker für seine Absicht – und behalte die Führung."},
+15:{t:"Wann ist Feierabend wirklich Feierabend?",min:"ca. 4 Min.",wb:"grenzen",q:"Workbook „Grenzen ohne Schuld“, Tag 7 (S. 11)",i:"Gerade im Job verwechseln wir Einsatz mit Wert. Wer jede Zusatzaufgabe annimmt, wird selten gelobt – aber oft überlastet. Grenzen im Job sind Professionalität, keine Faulheit.",h:["Wo übernehme ich im Job mehr, als meine Aufgabe ist?","Mein Satz für die nächste Zusatzaufgabe (z. B. „Das schaffe ich diese Woche nicht. Was soll ich dafür liegen lassen?“):","Wann ist mein Feierabend wirklich Feierabend?","Eine Grenze, die ich ab Montag halte:"],tip:"Leg eine feste Uhrzeit fest, ab der du keine Arbeitsnachrichten mehr liest."},
+16:{t:"Grenz-Inventur: Wo bist du müde?",min:"ca. 4 Min.",wb:"grenzen",q:"Workbook „Grenzen ohne Schuld“, Tag 1 (S. 5)",i:"Grenzen beginnen nicht mit einem Nein, sondern mit einem Gefühl: Erschöpfung, Ärger, ein Ziehen im Bauch. Diese Signale zeigen, wo eine Grenze fehlt. Heute machst du Inventur.",h:["Wo fühle ich mich regelmäßig ausgelaugt? (Job, Familie, Freundschaften, Handy …)","Bei wem sage ich am häufigsten Ja, obwohl ich Nein meine?","Woran merke ich im Körper, dass eine Grenze überschritten ist?"],tip:"Markiere den Bereich, der dich am meisten Kraft kostet. Mit ihm arbeitest du in den nächsten Tagen."},
+17:{t:"Das kleine Nein",min:"ca. 4 Min.",wb:"grenzen",q:"Workbook „Grenzen ohne Schuld“, Tag 5 (S. 9)",i:"Ein Nein muss nicht hart sein. Es darf freundlich, kurz und ohne lange Begründung sein. Je öfter du kleine Neins übst, desto leichter werden die großen.",h:["Mein kleines Nein für diese Woche (konkrete Situation):","Mein Satz dafür:","Was ich NICHT mehr dazusage (z. B. lange Entschuldigungen):","Nachher: Wie ist es gelaufen?"],tip:"Übe den Satz laut, bevor du ihn brauchst. Ein Satz, den der Mund kennt, fällt leichter."},
+18:{t:"Deine zwei Sätze für ein freundliches Nein",min:"ca. 3 Min.",wb:"grenzen",q:"Workbook „Grenzen ohne Schuld“, Satzbank (S. 15) – hier 6 von 20 Sätzen",i:"Such dir zwei Sätze aus, die nach dir klingen, und übe sie laut. Du musst dich nicht rechtfertigen.",h:["„Das passt für mich gerade nicht.“","„Ich sage dir morgen Bescheid.“","„Danke, dass du an mich denkst – diesmal nicht.“","„Ich nehme mir kurz Zeit zum Nachdenken.“","„Was soll ich dafür liegen lassen?“","„Ich helfe gern – bis 16 Uhr.“","Meine zwei Lieblingssätze:"],tip:"Übe den Satz laut, bevor du ihn brauchst. Ein Satz, den der Mund kennt, fällt leichter."},
+19:{t:"Der „Ich bleibe bis …“-Planer",min:"ca. 5 Min.",wb:"feiertage",q:"„Feiertags-Survival-Kit“, Vorher · Schritt 2 (S. 4)",i:"Wer vorher entscheidet, wann er geht, muss es nicht mitten im Trubel entscheiden. Plane Ankunft, Abfahrt und deinen Ausweg für jeden Termin. Psychologisch gut belegt: Konkrete Wenn-dann-Pläne machen es deutlich wahrscheinlicher, dass wir uns in schwierigen Momenten an unsere Vorsätze halten (Gollwitzer, 1999).",h:["Tag / Zeit – wo und mit wem?","Ich komme … – ich gehe …","Mein Ausweg (Spaziergang, früher fahren …)","Mein Wenn-dann-Plan: Wenn ich merke, dass ___ , dann ___ .","Wer weiß von meinem Plan und unterstützt mich?"],tip:"Sag deine Abfahrtszeit gleich bei der Ankunft an: „Ich bleibe bis 20 Uhr.“ Dann ist es keine Flucht, sondern ein Plan."},
+20:{t:"Wenn andere auf dein Nein reagieren",min:"ca. 3 Min.",wb:"grenzen",q:"Workbook „Grenzen ohne Schuld“, Werkzeug Gegenwind (S. 16) – hier 3 von 6 Reaktionen",i:"Ein Nein löst manchmal Gegenwind aus. Das heißt nicht, dass deine Grenze falsch ist. Die wichtigste Technik: denselben freundlichen Satz gelassen wiederholen, statt neu zu diskutieren (in Selbstbehauptungstrainings „kaputte Schallplatte“ genannt).",h:["<b>Schuld machen:</b> „Nach allem, was ich für dich getan habe …“ → „Ich bin dir dankbar. Und trotzdem ist meine Antwort diesmal Nein.“","<b>Druck und Wiederholung:</b> „Komm schon, nur dieses eine Mal.“ → „Ich verstehe, dass es dir wichtig ist. Meine Antwort bleibt Nein.“ (ruhig wiederholen)","<b>Rechtfertigung verlangen:</b> „Warum denn nicht?“ → „Ich habe mich so entschieden.“ Eine Begründung ist ein Angebot, keine Pflicht.","Welche Reaktion kennst du – und welche Antwort nimmst du dir mit? Sag sie dir dreimal laut vor."]},
+21:{t:"Die Absprache mit deiner Begleitung",min:"ca. 5 Min.",wb:"feiertage",q:"„Feiertags-Survival-Kit“, Vorher · Schritt 5 (S. 7)",i:"Gehst du mit Partnerin, Partner, Freundin oder Geschwistern zu Familienfeiern? Dann sprecht vorher ab, wie ihr euch gegenseitig stützt. Zehn Minuten Absprache ersparen oft einen ganzen Abend voller Anspannung.",h:["Wann fahren wir – und wer entscheidet, wenn es früher sein muss?","Unser Codewort oder Zeichen für „Ich brauche eine Pause“ oder „Lass uns gehen“:","Welche Themen fängt mein Gegenüber für mich ab (und ich für ihn oder sie)?"],tip:"Vereinbart, dass ein Codewort nie diskutiert wird: Wer es sagt, bekommt die Pause – Erklärungen gibt es später im Auto."},
+22:{t:"Wenn es kracht: Ausstieg in 4 Schritten",min:"ca. 3 Min.",wb:"feiertage",q:"„Feiertags-Survival-Kit“, Währenddessen (S. 9)",i:"Ein Kommentar, ein Blick, ein alter Streit – und plötzlich fühlst du dich wieder wie 14. Das ist eine ganz normale Stressreaktion. Diese vier Schritte helfen dir, wieder bei dir anzukommen, bevor du reagierst.",h:["<b>Bemerken:</b> „Ah, jetzt werde ich getriggert.“ Benennen schafft Abstand.","<b>Raus:</b> Geh kurz aus dem Raum – Bad, Balkon, Küche, Haustür. „Ich hole kurz frische Luft“ genügt.","<b>Ankommen (5-4-3-2-1):</b> Nenne still 5 Dinge, die du siehst, 4, die du hörst, 3, die du spürst, 2, die du riechst, 1, das du schmeckst. Atme dabei länger aus als ein.","<b>Entscheiden:</b> Will ich zurück? Einen meiner Sätze sagen? Früher gehen? Alles ist erlaubt.","Mein Rückzugsort im Haus:"],tip:"Probier Schritt 3 heute einmal in Ruhe aus – dann kennt dein Körper ihn, wenn es darauf ankommt."},
+23:{t:"Kleine Ideen, die Verbindung schaffen",min:"ca. 3 Min.",wb:"feiertage",q:"„Feiertags-Survival-Kit“, Allein an den Feiertagen (S. 11)",i:"Einsamkeit ist kein persönliches Versagen. Sehr viele Menschen verbringen diese Tage allein – du siehst sie nur nicht in den Fotos. Such dir eine Idee aus und plane sie fest ein:",h:["Einen festen Tagesplan machen (Spaziergang, Lieblingsessen, Film am Abend)","Eine Person anrufen, an die ich lange nicht gedacht habe","Einen Gottesdienst, ein Konzert oder ein offenes Feiertagsessen in meiner Stadt besuchen","Ehrenamtlich helfen (Tafel, Wärmestube, Tierheim)","Mir selbst einen Brief schreiben: Was hat mich dieses Jahr getragen?"],tip:"Reden geht jederzeit: TelefonSeelsorge 0800 111 0 111 · 0800 111 0 222 · 116 123 – kostenlos, anonym, rund um die Uhr, auch an Feiertagen. Silbernetz (ab 60 Jahren) 0800 4 70 80 90 – kostenlos, zum Reden gegen Einsamkeit."},
+24:{t:"Rückblick statt Vorsätze",min:"ca. 5 Min.",wb:"feiertage",q:"„Feiertags-Survival-Kit“, Danach (S. 14)",i:"Neujahrsvorsätze scheitern oft, weil sie mit dem Satz „Ab jetzt muss ich …“ beginnen. Ein freundlicher Rückblick wirkt besser: Er zeigt dir, was du schon geschafft hast. Dankbarkeit bewusst zu notieren hängt in Studien mit mehr Wohlbefinden zusammen (Emmons & McCullough, 2003).",h:["Drei Momente aus diesem Jahr, für die ich dankbar bin:","Was nehme ich mit ins neue Jahr – und was lasse ich hier?","Ein kleiner Schritt, den ich im Januar gehen möchte (so klein, dass er sicher klappt):"]}
+};
+/* Kurzfassung der Einleitung (Sätze aus der Einleitung, sichtbar über den Schritten; die volle Einleitung steht unter „Mehr dazu“) */
+const UK={5:"Heute geht es nur um einen kleinen Schritt.",6:"Eine kurze Übung für Momente, in denen der Kritiker besonders laut ist.",7:"Heute machst du sichtbar, wo ein alter Satz noch Entscheidungen trifft.",8:"Bewerte jeden Bereich von 0 (gar nicht geschützt) bis 10 (gut geschützt).",9:"Fortschritt zeigt sich darin, wie freundlich du mit dir umgehst, wenn es nicht klappt.",10:"Was würdest du einem Menschen sagen, den du magst, wenn er genau das erlebt hätte?",11:"Ein Name für den Kritiker schafft Abstand.",12:"Heute nimmst du dir eine Minute, um einfach nur hinzuschauen, ohne etwas zu verändern.",13:"Gedanken sind keine Tatsachen. Prüf deinen Gedanken wie ein Detektiv: Was spricht dafür, was dagegen?",14:"Hinter fast jedem harten Satz steckt eine Schutzabsicht.",15:"Grenzen im Job sind Professionalität, keine Faulheit.",16:"Erschöpfung, Ärger, ein Ziehen im Bauch zeigen, wo eine Grenze fehlt. Heute machst du Inventur.",17:"Ein Nein darf freundlich, kurz und ohne lange Begründung sein.",18:"Such dir zwei Sätze aus, die nach dir klingen, und übe sie laut. Du musst dich nicht rechtfertigen.",19:"Plane Ankunft, Abfahrt und deinen Ausweg für jeden Termin.",20:"Die wichtigste Technik: denselben freundlichen Satz gelassen wiederholen, statt neu zu diskutieren.",21:"Sprecht vorher ab, wie ihr euch gegenseitig stützt.",22:"Diese vier Schritte helfen dir, wieder bei dir anzukommen, bevor du reagierst.",23:"Einsamkeit ist kein persönliches Versagen. Such dir eine Idee aus und plane sie fest ein:",24:"Ein freundlicher Rückblick zeigt dir, was du schon geschafft hast."};
+const UOPT={23:1};
 const $=id=>document.getElementById(id),p=n=>String(n).padStart(2,"0");
 const berlin=()=>new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Berlin"}));
 const now=berlin();
@@ -146,72 +374,115 @@ const offen=n=>n<=heute;
 const IG=/Instagram|FBAN|FBAV/.test(navigator.userAgent),IOS=/iPhone|iPad|iPod/.test(navigator.userAgent);
 if(IG)document.addEventListener("click",e=>{const a=e.target.closest('a[href$=".ics"]');if(!a)return;e.preventDefault();alert("Instagram kann keine Kalender-Erinnerung öffnen.\nTippe oben rechts auf ••• → „Im externen Browser öffnen“ und dann noch einmal auf „Erinnerung“.");});
 let seen=[];try{seen=JSON.parse(localStorage.getItem("ab_seen")||"[]")}catch(e){}
-const markSeen=n=>{if(!seen.includes(n)){seen.push(n);try{localStorage.setItem("ab_seen",JSON.stringify(seen))}catch(e){}}};
+const markSeen=n=>{if(!seen.includes(n)){seen.push(n);try{localStorage.setItem("ab_seen",JSON.stringify(seen))}catch(e){}}prog();};
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+/* abgehakte Mini-Übungen (nur lokal, localStorage "ab_uebung") */
+let ueb=[];try{ueb=JSON.parse(localStorage.getItem("ab_uebung")||"[]")}catch(e){}
+const doneTxt=d=>d?"✓ Erledigt – schön, dass du dir die Zeit genommen hast":"Übung gemacht? Abhaken";
+function uebung(n){const u=U[n];if(!u)return"";const k=WBK[u.wb],d=ueb.includes(n),kurz=UK[n]||"";
+ const tipSichtbar=u.tip&&/0800/.test(u.tip);/* Tipps mit Telefonnummern bleiben sichtbar */
+ return `<div class="ueb"><div class="ueb-k"><span class="eyebrow">${u.wb==="start"?"Mini-Übung":"Mini-Übung aus dem Workbook"}</span><span class="min">⏱ ${u.min} · Zettel oder Notizen-App</span></div>
+ <h3>${u.t}</h3>${kurz?`<p class="lead">${kurz}</p>`:""}
+ <ol class="steps${UOPT[n]?" opt":""}">${u.h.map(x=>`<li>${x}</li>`).join("")}</ol>
+ ${u.timer?`<div class="btns" style="margin:4px 0 0"><button class="btn o sm" type="button" data-timer="${u.timer}">1-Minuten-Timer starten</button></div>`:""}
+ ${tipSichtbar?`<p class="tip"><b>Tipp:</b> ${u.tip}</p>`:""}
+ <div class="btns"><button class="btn${d?"":" o"} sm" type="button" data-done="${n}" aria-pressed="${d}">${doneTxt(d)}</button></div>
+ <details class="more"><summary>Mehr dazu${u.tip&&!tipSichtbar?" · Tipp":""} · Quelle</summary><div class="more-b">
+ <p>${u.i}</p><p>Du brauchst nur einen Zettel oder deine Notizen-App.</p>
+ ${u.tip&&!tipSichtbar?`<p class="tip"><b>Tipp:</b> ${u.tip}</p>`:""}
+ <p class="ueb-src">Aus: ${u.q}. ${u.wb==="start"?`Tag für Tag weiter geht es in den Workbooks, zum Beispiel in „Leiser Kritiker“. <a href="../#produkt-leiser-kritiker">Ins Heft blättern</a>`:`Im ganzen Heft ${k[0]} (${k[1]}): ${k[2]}. <a href="../#produkt-${u.wb}">Ins Heft blättern</a>`}</p>
+ </div></details></div>`;}
+
+function waBtn(n){const t=T.find(x=>x.tag===n);const txt=`Schau mal, ein kostenloser Adventskalender für mehr Selbstwert 🎄${t?` Heute: „${t.satz}“`:""}\nJeden Tag ein Türchen bis Heiligabend, ohne Anmeldung:\nhttps://aufwaertsblick.netlify.app/t/${n}`;return `<a class="btn wa sm" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Per WhatsApp schicken</a>`;}
+function aktionen(n){return `<a class="btn sm" href="img/tuerchen_${p(n)}.jpg" download="AufwaertsBlick_Tuerchen_${p(n)}.jpg">Als Handy-Hintergrund speichern</a><button class="btn o sm" type="button" data-share="${n}">Teilen</button>${waBtn(n)}${IG||IOS?'<p class="hint">Tipp fürs iPhone: Bild gedrückt halten und „Zu Fotos hinzufügen“ wählen – dann kannst du es als Hintergrund einstellen.</p>':""}`;}
 
 function inhalt(t,dialog){
  const wb=WB[t.tag],w=WBT[wb];
- return `<div class="tag">Türchen ${t.tag} · ${t.tag}. Dezember</div>
- <div class="buehne" style="background-image:url(img/zu_${p(t.tag)}.jpg)"><p class="q" ${dialog?'id="dq"':''}>„${esc(t.satz)}“</p><p class="mot"><span>Für dich</span>${M[t.tag]}</p></div>
- <div class="wert"><small>Dein Wert-Satz</small>${W[t.tag]}</div>
- <div class="imp"><b>Dein Impuls für heute:</b> ${esc(t.impuls)}</div>
- ${t.quelle==="buch"?'<p class="src">aus „Trotz allem – aufwärts“</p>':""}
- <div class="btns"><a class="btn" href="img/tuerchen_${p(t.tag)}.jpg" download="AufwaertsBlick_Tuerchen_${p(t.tag)}.jpg">Als Handy-Hintergrund speichern</a><button class="btn o" type="button" data-share="${t.tag}">Teilen</button></div>
- ${IG||IOS?'<p class="hint">Tipp fürs iPhone: Bild oben gedrückt halten und „Zu Fotos hinzufügen“ wählen – dann kannst du es als Hintergrund einstellen.</p>':""}
+ return `<span class="eyebrow">Türchen ${t.tag} · ${t.tag}. Dezember</span>
+ <blockquote class="quote"><p class="q" ${dialog?'id="dq"':''}>„${esc(t.satz)}“</p>${t.quelle==="buch"?'<cite>Satz aus „Trotz allem – aufwärts“</cite>':""}</blockquote>
+ <div class="wert"><span class="eyebrow">Dein Wert-Satz</span>${W[t.tag]}</div>
+ <p class="mot"><b>Für dich:</b> ${M[t.tag]}</p>
+ <div class="imp"><span class="eyebrow">Dein Impuls für heute</span><p>${esc(t.impuls)}</p></div>
+ ${uebung(t.tag)}
  ${t.krise?'<div class="k">Wenn es dir gerade sehr schlecht geht: TelefonSeelsorge 0800 111 0 111 (kostenlos, rund um die Uhr) · Notruf 112. Du bist nicht allein.</div>':""}
- ${w?`<div class="pass"><div class="tag">Passend zu diesem Türchen</div><h3>${w[0]}</h3><p>${w[1]}</p>${wb==="start"?"":`<p class="anders"><b>Anders als ein Spruch:</b> Ein Satz tut kurz gut. Ein Workbook gibt dir jeden Tag eine Übung und Raum zum Aufschreiben, damit sich etwas festigt. Kein Wundermittel und kein Ersatz für Therapie.</p>${VERKAUF_OFFEN?"":`<p class="anders"><b>Ehrlich gesagt:</b> Kaufen kannst du es noch nicht – wir warten auf die Freigabe durch unseren Zahlungsanbieter. Sobald es so weit ist, sagen wir es zuerst auf Instagram. Hineinblättern kannst du schon.</p>`}`}<div class="btns">${wb==="start"?`<a class="btn" href="${w[2]}" target="_blank" rel="noopener">${w[3]}</a>`:`<a class="btn" href="../#produkt-${wb}">${VERKAUF_OFFEN?"Ansehen":"Ins Heft blättern"}</a><a class="btn o" href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">@aufwaertsblick folgen</a>`}</div></div>`:""}`;
+ ${w?`<div class="pass panel"><span class="eyebrow">Passend zu diesem Türchen</span><h3>${w[0]}</h3><p>${w[1]}</p>${wb==="start"?"":`<p class="anders"><b>Anders als ein Spruch:</b> Ein Satz tut kurz gut. Ein Workbook gibt dir jeden Tag eine Übung und Raum zum Aufschreiben, damit sich etwas festigt. Kein Wundermittel und kein Ersatz für Therapie.</p>${VERKAUF_OFFEN?"":`<p class="anders"><b>Ehrlich gesagt:</b> Kaufen kannst du es noch nicht – wir warten auf die Freigabe durch unseren Zahlungsanbieter. Sobald es so weit ist, sagen wir es zuerst auf Instagram. Hineinblättern kannst du schon.</p>`}`}<div class="btns">${wb==="start"?`<a class="btn sm" href="${w[2]}">${w[3]}</a><a class="btn o sm" href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">@aufwaertsblick folgen</a>`:`<a class="btn sm" href="../#produkt-${wb}">${VERKAUF_OFFEN?"Ansehen":"Ins Heft blättern"}</a><a class="btn o sm" href="https://www.instagram.com/aufwaertsblick/" target="_blank" rel="noopener">@aufwaertsblick folgen</a>`}</div></div>`:""}`;
 }
 
-/* Fortschritt */
-const anz=Math.max(0,Math.min(20,heute-4));
-$("prog").innerHTML=heute<5?"":`<span>${anz} von 20 offen</span><span class="bar" aria-hidden="true"><i style="width:${anz*5}%"></i></span><span>${heute>=24?"Frohe Weihnachten!":(24-Math.min(heute,24))+" Tage bis Heiligabend"}</span>`;
+/* Fortschritt: wie viele Türchen du schon geöffnet hast (localStorage "ab_seen") */
+function prog(){const el=$("prog");if(!el)return;if(heute<5){el.innerHTML="";return}
+ const x=seen.filter(n=>n>=5&&n<=24&&offen(n)).length;
+ el.innerHTML=`<span><b>${x}</b> von 20 Türchen geöffnet</span><span class="bar" aria-hidden="true"><i style="width:${x*5}%"></i></span><span>${heute>=24?"Frohe Weihnachten!":(24-Math.min(heute,24))+" Tage bis Heiligabend"}</span>`;}
+prog();
 
 /* Heute-Karte */
 const H=$("heute");
 function countdown(){const n=berlin(),m=new Date(n);m.setHours(24,0,0,0);const s=Math.max(0,Math.floor((m-n)/1000));return `${Math.floor(s/3600)} Std. ${p(Math.floor(s%3600/60))} Min.`}
-if(heute<5){const d=new Date(2026,11,5),t=new Date(now.getFullYear(),now.getMonth(),now.getDate()),k=Math.round((d-t)/864e5);
- H.innerHTML=`<div class="soon" style="grid-column:1/-1"><b>${k}</b><div><h2 style="font-size:24px;margin:0 0 4px">${k===1?"Morgen":"In "+k+" Tagen"} öffnet sich das erste Türchen.</h2><span>Schau ab 0 Uhr vorbei – oder täglich gegen 18:30 Uhr auf Instagram. <a href="erinnerung.ics">Erinnerung in den Kalender</a></span></div></div>`;}
+if(heute<5){const d=new Date(2026,11,5),t=new Date(now.getFullYear(),now.getMonth(),now.getDate()),k=Math.round((d-t)/864e5);H.classList.add("leer");
+ H.innerHTML=`<div class="soon"><b>${k}</b><div><h2 style="font-size:24px;margin:0 0 4px">${k===1?"Morgen":"In "+k+" Tagen"} öffnet sich das erste Türchen.</h2><span>Schau ab 0 Uhr vorbei – oder täglich gegen 18:30 Uhr auf Instagram. <a href="erinnerung.ics">Erinnerung in den Kalender</a></span></div></div>`;}
 else{const n=Math.min(heute,24),t=T.find(x=>x.tag===n);
- H.innerHTML=`<div class="pic" style="background-image:url(img/zu_${p(n)}.jpg)"><img src="img/tuerchen_${p(n)}.jpg" width="1080" height="1920" alt="Türchen ${n}: ${esc(t.satz)}" fetchpriority="high">${seen.includes(n)?"":`<div class="wings" id="wings"><i style="background-image:url(img/zu_${p(n)}.jpg)"></i><i style="background-image:url(img/zu_${p(n)}.jpg)"></i><b>${p(n)}</b></div>`}<span class="badge">${heute>24?"Türchen 24":"Heute geöffnet"}</span></div>
+ H.innerHTML=`<div class="pic"><span class="badge">${heute>24?"Türchen 24":"Heute geöffnet"}</span><div class="frame"><img src="img/tuerchen_${p(n)}.jpg" width="1080" height="1920" alt="Türchen ${n}: ${esc(t.satz)}" fetchpriority="high">${seen.includes(n)?"":`<div class="wings" id="wings"><i style="background-image:url(img/zu_${p(n)}.jpg)"></i><i style="background-image:url(img/zu_${p(n)}.jpg)"></i><b>${p(n)}</b></div>`}</div><div class="pic-actions">${aktionen(n)}</div></div>
  <div class="tx">${inhalt(t,false)}${heute<24?`<p class="next">Nächstes Türchen in <b id="cd">${countdown()}</b> · <a href="erinnerung.ics">Erinnerung einrichten</a></p>`:""}</div>`;
  if($("wings")){const wg=$("wings");setTimeout(()=>{wg.classList.add("auf");funken(wg.parentNode);setTimeout(()=>wg.remove(),1400)},650)}
  markSeen(n);
- if($("cd"))setInterval(()=>{$("cd").textContent=countdown()},30000);}
+ if($("cd"))setInterval(()=>{$("cd").textContent=countdown()},30000);
+ /* Sticky-Leiste (mobil): erscheint, sobald der Kopfbereich weggescrollt ist */
+ const tb=$("topbar");$("tbA").innerHTML=`<a class="btn l" href="#heute" tabindex="-1">Türchen heute</a><button class="btn o" type="button" data-share="${n}" tabindex="-1">Teilen</button>`;
+ if("IntersectionObserver"in window)new IntersectionObserver(e=>{const s=!e[0].isIntersecting;tb.classList.toggle("show",s);tb.setAttribute("aria-hidden",String(!s));tb.querySelectorAll("a,button").forEach(x=>x.tabIndex=s?0:-1)}).observe(document.querySelector("header"));}
 
 /* Raster */
 const g=$("g");
 for(let n=5;n<=24;n++){const b=document.createElement("button");b.type="button";b.className="d";
  if(!offen(n)){b.classList.add("zu");if(n===heute+1)b.classList.add("morgen");b.style.backgroundImage=`url(img/zu_${p(n)}.jpg)`;b.innerHTML=`<span class="rib" aria-hidden="true"></span><span class="n">${p(n)}</span><small>${n===heute+1?"öffnet morgen":"öffnet am "+n+".12."}</small>`;b.disabled=true;b.setAttribute("aria-label","Türchen "+n+", öffnet am "+n+". Dezember");}
- else{const t=T.find(x=>x.tag===n);b.classList.add("offen");if(n===heute)b.classList.add("heute");
+ else{b.classList.add("offen");if(n===heute)b.classList.add("heute");
   b.innerHTML=`<img loading="lazy" src="img/klein_${p(n)}.jpg" width="360" height="640" alt="">${seen.includes(n)?'<span class="ok" aria-hidden="true">✓</span>':'<span class="neu">neu</span>'}`;
   b.setAttribute("aria-label","Türchen "+n+" öffnen"+(n===heute?" (heute)":""));b.onclick=()=>auf(n);}
  g.appendChild(b);}
 
 /* Dialog */
 const dl=$("dl");
-function auf(n){const t=T.find(x=>x.tag===n);$("di").src=`img/tuerchen_${p(n)}.jpg`;$("di").alt="Türchen "+n;$("dm").innerHTML=inhalt(t,true);
+function auf(n){const t=T.find(x=>x.tag===n);$("di").src=`img/tuerchen_${p(n)}.jpg`;$("di").alt="Türchen "+n+": "+t.satz;$("da").innerHTML=aktionen(n);$("dm").innerHTML=inhalt(t,true);
  markSeen(n);const b=g.children[n-5],m=b&&b.querySelector(".neu");if(m)m.outerHTML='<span class="ok" aria-hidden="true">✓</span>';
- history.replaceState(null,"","#t"+n);dl.showModal();}
-dl.addEventListener("close",()=>history.replaceState(null,"",location.pathname));
+ history.replaceState(null,"","#t"+n);dl.showModal();dl.scrollTop=0;}
+dl.addEventListener("close",()=>history.replaceState(null,"",location.pathname+location.search));
 dl.addEventListener("click",e=>{if(e.target===dl)dl.close()});$("dx").onclick=()=>dl.close();
 
 /* Teilen */
-document.addEventListener("click",e=>{const b=e.target.closest("[data-share]");if(!b)return;const n=+b.dataset.share,t=T.find(x=>x.tag===n);
- const url=location.origin+location.pathname+"#t"+n,d={title:"AufwärtsBlick Türchen "+n,text:"„"+t.satz+"“ – "+W[n]+" (Türchen "+n+" im AufwärtsBlick-Adventskalender)",url};
- if(navigator.share)navigator.share(d).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>{b.textContent="Link kopiert ✓"});});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-share]");if(!b)return;let url,d;
+ if(b.dataset.share==="niko"){url=location.origin+location.pathname+"#nikolaus";d={title:"AufwärtsBlick Nikolaus-Geschenk",text:"12 Kritiker-Sätze – und was du antworten kannst. Gratis im AufwärtsBlick-Adventskalender.",url};}
+ else{const n=+b.dataset.share,t=T.find(x=>x.tag===n);if(!t)return;url=location.origin+"/t/"+n;d={title:"AufwärtsBlick Türchen "+n,text:"„"+t.satz+"“ – "+W[n]+" (Türchen "+n+" im AufwärtsBlick-Adventskalender)",url};}
+ if(navigator.share)navigator.share(d).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>{b.textContent="Link kopiert ✓"}).catch(()=>{});});
+
+/* Mini-Übung abhaken */
+document.addEventListener("click",e=>{const b=e.target.closest("[data-done]");if(!b)return;const n=+b.dataset.done,d=!ueb.includes(n);
+ ueb=d?ueb.concat(n):ueb.filter(x=>x!==n);try{localStorage.setItem("ab_uebung",JSON.stringify(ueb))}catch(err){}
+ document.querySelectorAll('[data-done="'+n+'"]').forEach(x=>{x.textContent=doneTxt(d);x.setAttribute("aria-pressed",String(d));x.classList.toggle("o",!d)});});
+/* 1-Minuten-Timer */
+document.addEventListener("click",e=>{const b=e.target.closest("[data-timer]");if(!b||b.dataset.run)return;let s=+b.dataset.timer;b.dataset.run="1";
+ const iv=setInterval(()=>{s--;if(s<=0){clearInterval(iv);b.textContent="Minute vorbei. Was fühlst du gerade?";delete b.dataset.run;}else b.textContent="Noch "+s+" Sek. – atme ruhig";},1000);b.textContent="Noch "+s+" Sek. – atme ruhig";});
+
+/* Nikolaus-Geschenk: am 6.12. oben, danach weiter unten erreichbar */
+const NK=$("nikolaus");
+if(!VERKAUF_OFFEN)document.querySelectorAll(".vk-zu").forEach(x=>x.hidden=false);else document.querySelectorAll(".vk-zu").forEach(x=>x.hidden=true);
+if(heute>=6){NK.hidden=false;
+ if(heute===6)$("nkTeaser").innerHTML=`<a class="nk-teaser" href="#nikolaus"><span class="e" aria-hidden="true">🎅</span><span><b>Heute ist Nikolaus – hier ist dein Geschenk</b>12 Kritiker-Sätze und was du antworten kannst. Komplett aus dem Workbook, gratis. <u>Zum Geschenk ↓</u></span></a>`;
+ else{document.querySelector(".cards").before(NK);$("nkTeaser").innerHTML=`<a class="nk-klein" href="#nikolaus">🎅 Nikolaus-Geschenk verpasst? Es ist noch da: 12 Kritiker-Sätze und was du antworten kannst ↓</a>`;}
+ if(location.hash==="#nikolaus"||/[?&]nikolaus/.test(location.search)){let nkUser=false;const go=()=>{if(!nkUser)NK.scrollIntoView()};["touchstart","wheel","keydown"].forEach(ev=>addEventListener(ev,()=>{nkUser=true},{once:true,passive:true}));[60,500,1200,2500].forEach(ms=>setTimeout(go,ms));addEventListener("load",go);}}
+$("druck").onclick=()=>{try{window.print()}catch(err){}};
 
 /* Direktlink #t7 */
 const m=location.hash.match(/^#t(\d{1,2})$/);if(m&&+m[1]>=5&&+m[1]<=24&&offen(+m[1])&&+m[1]!==Math.min(heute,24))auf(+m[1]);
 
 /* Funken */
 function funken(el){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const r=el.getBoundingClientRect();for(let i=0;i<22;i++){const s=document.createElement("span");s.className="spark";s.style.left=r.width/2+"px";s.style.top=r.height/2+"px";const a=Math.random()*Math.PI*2,d=60+Math.random()*120;s.style.setProperty("--x",Math.cos(a)*d+"px");s.style.setProperty("--y",Math.sin(a)*d+"px");s.style.animationDelay=Math.random()*.25+"s";el.appendChild(s);setTimeout(()=>s.remove(),1800)}}
-/* Schnee */
+/* Schnee mit goldenem Funkeln */
 (()=>{const c=$("snow");if(!c||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const x=c.getContext("2d");let w,h,f=[];
  const size=()=>{w=c.width=c.offsetWidth;h=c.height=c.offsetHeight};size();addEventListener("resize",size);
- for(let i=0;i<(w<700?28:55);i++)f.push({x:Math.random()*w,y:Math.random()*h,r:.6+Math.random()*1.8,v:.25+Math.random()*.6,o:Math.random()*6});
- let t=0,vis=true;if("IntersectionObserver"in window)new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(c);(function loop(){if(!document.hidden&&vis){x.clearRect(0,0,w,h);t+=.01;for(const s of f){s.y+=s.v;s.x+=Math.sin(t+s.o)*.3;if(s.y>h)s.y=-4,s.x=Math.random()*w;x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fillStyle="rgba(255,240,225,"+(.35+s.r/4)+")";x.fill()}}requestAnimationFrame(loop)})()})();
+ for(let i=0;i<(w<700?26:50);i++)f.push({x:Math.random()*w,y:Math.random()*h,r:.6+Math.random()*1.7,v:.2+Math.random()*.5,o:Math.random()*6,g:Math.random()<.18});
+ let t=0,vis=true;if("IntersectionObserver"in window)new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(c);(function loop(){if(!document.hidden&&vis){x.clearRect(0,0,w,h);t+=.01;for(const s of f){s.y+=s.v;s.x+=Math.sin(t+s.o)*.3;if(s.y>h)s.y=-4,s.x=Math.random()*w;x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fillStyle=s.g?"rgba(238,217,162,"+(.35+.35*Math.abs(Math.sin(t*3+s.o)))+")":"rgba(255,248,235,"+(.3+s.r/4)+")";x.fill()}}requestAnimationFrame(loop)})()})();
 /* sanftes Einblenden */
-if("IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}));
- document.querySelectorAll(".d,.card").forEach((d,i)=>{d.classList.add("rv");d.style.transitionDelay=(i%4)*50+"ms";io.observe(d)});}
+if(false){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}));
+ document.querySelectorAll(".d,.cards>.card,.heft").forEach((d,i)=>{d.classList.add("rv");d.style.transitionDelay=(i%4)*50+"ms";io.observe(d)});
+ const rvSafe=()=>document.querySelectorAll(".rv:not(.in)").forEach(e=>{if(e.getBoundingClientRect().top<innerHeight*.98)e.classList.add("in")});addEventListener("scroll",rvSafe,{passive:true});setTimeout(rvSafe,400);setTimeout(()=>document.querySelectorAll(".rv:not(.in)").forEach(e=>e.classList.add("in")),6000);}
 }
 </script></body></html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="8ea4b1e0-a7cf-4301-abf6-910199d07c79" data-app-host="app.netlify.com" data-account-tier="free"></script>
